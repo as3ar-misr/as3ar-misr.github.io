@@ -1,6 +1,6 @@
 {
   "site": "https://as3ar-misr.github.io",
-  "generated_at": "2026-12-20T03:29:54.082Z",
+  "generated_at": "2026-12-20T03:30:57.812Z",
   "prices": {
     "gold24": {
       "sell": 6628.5,
@@ -12,7 +12,7 @@
         "name": "آي صاغة (iSagha)",
         "url": "https://market.isagha.com/prices"
       },
-      "read_at": "2026-12-20T03:29:54.082Z",
+      "read_at": "2026-12-20T03:30:57.812Z",
       "live": true
     },
     "gold21": {
@@ -25,7 +25,7 @@
         "name": "آي صاغة (iSagha)",
         "url": "https://market.isagha.com/prices"
       },
-      "read_at": "2026-12-20T03:29:54.082Z",
+      "read_at": "2026-12-20T03:30:57.812Z",
       "live": true
     },
     "gold18": {
@@ -38,7 +38,7 @@
         "name": "آي صاغة (iSagha)",
         "url": "https://market.isagha.com/prices"
       },
-      "read_at": "2026-12-20T03:29:54.082Z",
+      "read_at": "2026-12-20T03:30:57.812Z",
       "live": true
     },
     "usd_cbe": {
@@ -50,7 +50,7 @@
         "name": "البنك المركزي المصري",
         "url": "https://www.cbe.org.eg/en/economic-research/statistics/exchange-rates"
       },
-      "read_at": "2026-12-20T03:29:54.082Z",
+      "read_at": "2026-12-20T03:30:57.812Z",
       "live": true
     },
     "eur_cbe": {
@@ -62,7 +62,7 @@
         "name": "البنك المركزي المصري",
         "url": "https://www.cbe.org.eg/en/economic-research/statistics/exchange-rates"
       },
-      "read_at": "2026-12-20T03:29:54.082Z",
+      "read_at": "2026-12-20T03:30:57.812Z",
       "live": true
     },
     "usd": {
@@ -73,7 +73,7 @@
         "name": "ExchangeRate-API",
         "url": "https://www.exchangerate-api.com/"
       },
-      "read_at": "2026-12-20T03:29:54.082Z",
+      "read_at": "2026-12-20T03:30:57.812Z",
       "live": true
     },
     "eur": {
@@ -84,7 +84,7 @@
         "name": "ExchangeRate-API",
         "url": "https://www.exchangerate-api.com/"
       },
-      "read_at": "2026-12-20T03:29:54.082Z",
+      "read_at": "2026-12-20T03:30:57.812Z",
       "live": true
     }
   },
@@ -102,7 +102,7 @@
           "url": "https://dwajn.net/poultry"
         },
         "stamp": "الأحد 20 ديسمبر",
-        "read_at": "2026-12-20T03:29:54.082Z",
+        "read_at": "2026-12-20T03:30:57.812Z",
         "live": true
       },
       "shop": {
@@ -114,7 +114,7 @@
           "url": "https://www.meatmasr.com/poultry/"
         },
         "stamp": "الأحد 3:00 م",
-        "read_at": "2026-12-20T03:29:54.082Z",
+        "read_at": "2026-12-20T03:30:57.812Z",
         "live": true
       }
     },
@@ -131,7 +131,7 @@
           "url": "https://dwajn.net/poultry"
         },
         "stamp": "الأحد 20 ديسمبر",
-        "read_at": "2026-12-20T03:29:54.082Z",
+        "read_at": "2026-12-20T03:30:57.812Z",
         "live": true
       },
       "shop": {
@@ -143,7 +143,7 @@
           "url": "https://www.meatmasr.com/poultry/"
         },
         "stamp": "الأحد 3:00 م",
-        "read_at": "2026-12-20T03:29:54.082Z",
+        "read_at": "2026-12-20T03:30:57.812Z",
         "live": true
       }
     },
@@ -160,7 +160,7 @@
           "url": "https://dwajn.net/poultry"
         },
         "stamp": "الأحد 20 ديسمبر",
-        "read_at": "2026-12-20T03:29:54.082Z",
+        "read_at": "2026-12-20T03:30:57.812Z",
         "live": true
       },
       "shop": {
@@ -172,7 +172,7 @@
           "url": "https://www.meatmasr.com/poultry/"
         },
         "stamp": "الأحد 3:00 م",
-        "read_at": "2026-12-20T03:29:54.082Z",
+        "read_at": "2026-12-20T03:30:57.812Z",
         "live": true
       }
     },
@@ -189,7 +189,7 @@
           "url": "https://dwajn.net/poultry"
         },
         "stamp": "الأحد 20 ديسمبر",
-        "read_at": "2026-12-20T03:29:54.082Z",
+        "read_at": "2026-12-20T03:30:57.812Z",
         "live": true
       },
       "shop": {
@@ -201,7 +201,7 @@
           "url": "https://www.meatmasr.com/poultry/"
         },
         "stamp": "الأحد 3:00 م",
-        "read_at": "2026-12-20T03:29:54.082Z",
+        "read_at": "2026-12-20T03:30:57.812Z",
         "live": true
       }
     },
@@ -218,7 +218,7 @@
           "url": "https://dwajn.net/eggs"
         },
         "stamp": "الأحد 20 ديسمبر",
-        "read_at": "2026-12-20T03:29:54.082Z",
+        "read_at": "2026-12-20T03:30:57.812Z",
         "live": true
       },
       "shop": {
@@ -230,7 +230,7 @@
           "url": "https://www.meatmasr.com/eggs/"
         },
         "stamp": "الأحد 3:00 م",
-        "read_at": "2026-12-20T03:29:54.082Z",
+        "read_at": "2026-12-20T03:30:57.812Z",
         "live": true
       }
     },
@@ -247,7 +247,7 @@
           "url": "https://dwajn.net/eggs"
         },
         "stamp": "الأحد 20 ديسمبر",
-        "read_at": "2026-12-20T03:29:54.082Z",
+        "read_at": "2026-12-20T03:30:57.812Z",
         "live": true
       },
       "shop": {
@@ -259,9 +259,145 @@
           "url": "https://www.meatmasr.com/eggs/"
         },
         "stamp": "الأحد 3:00 م",
-        "read_at": "2026-12-20T03:29:54.082Z",
+        "read_at": "2026-12-20T03:30:57.812Z",
         "live": true
       }
     }
+  },
+  "phones": {
+    "read_at": "2026-12-20T03:30:57.812Z",
+    "live": true,
+    "source": {
+      "name": "متجر سامسونج مصر",
+      "url": "https://www.samsung.com/eg/smartphones/all-smartphones/"
+    },
+    "items": [
+      {
+        "name": "Galaxy Z Fold8",
+        "price": 128999,
+        "currency": "EGP",
+        "url": "https://www.samsung.com/eg/smartphones/galaxy-z-fold8buy/?modelCode=SM-F971BLVBEGY",
+        "availability": "https://schema.org/InStock"
+      },
+      {
+        "name": "Galaxy Z Fold8 Ultra",
+        "price": 144999,
+        "currency": "EGP",
+        "url": "https://www.samsung.com/eg/smartphones/galaxy-z-fold8-ultrabuy/?modelCode=SM-F976BZKBEGY",
+        "availability": "https://schema.org/InStock"
+      },
+      {
+        "name": "Galaxy A18",
+        "price": 14240,
+        "currency": "EGP",
+        "url": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a18-light-blue-128gb-sm-a185glbkegy/",
+        "availability": "https://schema.org/InStock"
+      },
+      {
+        "name": "Galaxy A07s",
+        "price": 9270,
+        "currency": "EGP",
+        "url": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a07s-light-violet-64gb-sm-a077flvdegy/",
+        "availability": "https://schema.org/InStock"
+      },
+      {
+        "name": "Galaxy A08",
+        "price": 14760,
+        "currency": "EGP",
+        "url": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a08-dark-blue-128gb-sm-a085fdbhegy/",
+        "availability": "https://schema.org/InStock"
+      },
+      {
+        "name": "Galaxy S26 FE",
+        "price": 45950,
+        "currency": "EGP",
+        "url": "https://www.samsung.com/eg/smartphones/galaxy-s/galaxy-s26-fe-pistachio-256gb-sm-s741blggegy/",
+        "availability": "https://schema.org/InStock"
+      },
+      {
+        "name": "Galaxy A27 5G",
+        "price": 26800,
+        "currency": "EGP",
+        "url": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a27-5g-black-256gb-sm-a276bzkjmea/",
+        "availability": "https://schema.org/InStock"
+      },
+      {
+        "name": "Galaxy A37 5G",
+        "price": 35815,
+        "currency": "EGP",
+        "url": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a37-5g-awesome-white-256gb-sm-a376bzwwmea/",
+        "availability": "https://schema.org/InStock"
+      },
+      {
+        "name": "Galaxy A57 5G",
+        "price": 48360,
+        "currency": "EGP",
+        "url": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a57-5g-awesome-icyblue-512gb-sm-a576blbwmea/",
+        "availability": "https://schema.org/InStock"
+      },
+      {
+        "name": "Galaxy S26",
+        "price": 57700,
+        "currency": "EGP",
+        "url": "https://www.samsung.com/eg/smartphones/galaxy-s26/buy/?modelCode=SM-S942BZWOMEA",
+        "availability": "https://schema.org/InStock"
+      },
+      {
+        "name": "Galaxy S26+‎",
+        "price": 67800,
+        "currency": "EGP",
+        "url": "https://www.samsung.com/eg/smartphones/galaxy-s26/buy/?modelCode=SM-S947BZVIMEA",
+        "availability": "https://schema.org/InStock"
+      },
+      {
+        "name": "Galaxy S26 Ultra",
+        "price": 79300,
+        "currency": "EGP",
+        "url": "https://www.samsung.com/eg/smartphones/galaxy-s26-ultra/buy/?modelCode=SM-S948BZVIMEA",
+        "availability": "https://schema.org/InStock"
+      },
+      {
+        "name": "Galaxy A17 5G",
+        "price": 23850,
+        "currency": "EGP",
+        "url": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a17-5g-gray-256gb-sm-a176bzagmea/",
+        "availability": "https://schema.org/InStock"
+      },
+      {
+        "name": "Galaxy S25 FE",
+        "price": 48400,
+        "currency": "EGP",
+        "url": "https://www.samsung.com/eg/smartphones/galaxy-s/galaxy-s25-fe-white-512gb-sm-s731bzwwmea/",
+        "availability": "https://schema.org/InStock"
+      },
+      {
+        "name": "Galaxy A17",
+        "price": 18350,
+        "currency": "EGP",
+        "url": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a17-light-blue-256gb-sm-a175flbomea/",
+        "availability": "https://schema.org/InStock"
+      },
+      {
+        "name": "Galaxy A07",
+        "price": 11700,
+        "currency": "EGP",
+        "url": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a07-light-violet-128gb-sm-a075flvhegy/",
+        "availability": "https://schema.org/InStock"
+      },
+      {
+        "name": "Galaxy A26 5G",
+        "price": 20140,
+        "currency": "EGP",
+        "url": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a26-5g-white-256gb-sm-a266bzwjmea/",
+        "availability": "https://schema.org/InStock"
+      },
+      {
+        "name": "Galaxy S25 Ultra",
+        "price": 85225,
+        "currency": "EGP",
+        "url": "https://www.samsung.com/eg/smartphones/galaxy-s25-ultra/buy/?modelCode=SM-S938BZBPMEA",
+        "availability": "https://schema.org/InStock"
+      }
+    ]
   }
 }

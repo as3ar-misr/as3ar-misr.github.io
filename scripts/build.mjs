@@ -344,12 +344,12 @@ fs.writeFileSync(path.join(OUT, '404.html'), relativize(R.shell({ title: `الص
 // assets
 fs.copyFileSync(path.join(ROOT, 'src', 'style.css'), path.join(OUT, 'assets', 'style.css'));
 fs.copyFileSync(path.join(ROOT, 'src', 'app.js'), path.join(OUT, 'assets', 'app.js'));
-fs.copyFileSync(path.join(ROOT, 'src', 'og.png'), path.join(OUT, 'assets', 'og.png'));
+if (fs.existsSync(path.join(ROOT, 'src', 'og.png'))) fs.copyFileSync(path.join(ROOT, 'src', 'og.png'), path.join(OUT, 'assets', 'og.png'));
 fs.writeFileSync(path.join(OUT, 'assets', 'favicon.svg'),
   `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#0e7c66"/><path d="M18 42l9-20 9 20M22 35h10" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="45" cy="24" r="4" fill="#e9c46a"/></svg>`);
 
 // machine readable copy of what the page shows
-fs.writeFileSync(path.join(OUT, 'data', 'prices.json'), JSON.stringify({ site: R.SITE.url, generated_at: NOW, prices: P, markets: M }, null, 2));
+fs.writeFileSync(path.join(OUT, 'data', 'prices.json'), JSON.stringify({ site: R.SITE.url, generated_at: NOW, prices: P, markets: M, phones: PH }, null, 2));
 
 // sitemap + robots
 const urls = allPages.map((p) => `  <url><loc>${R.SITE.url}${p.slug === '/' ? '/' : p.slug}</loc><lastmod>${R.iso(NOW).slice(0, 10)}</lastmod><changefreq>hourly</changefreq><priority>${p.priority}</priority></url>`).join('\n');
