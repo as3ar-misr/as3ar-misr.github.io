@@ -13,6 +13,7 @@ const D = R.arDate(NOW);
 
 const usd = P.usd, eur = P.eur, usdC = P.usd_cbe, eurC = P.eur_cbe;
 const g21 = P.gold21, g24 = P.gold24, g18 = P.gold18;
+const PH = data.phones || null;
 const ch = M.chicken_white, sa = M.sasso, mo = M.mothers, ba = M.baladi, ew = M.eggs_white, er = M.eggs_red;
 
 const usdTxt = usd ? R.nf(usd.value, 2) : '—';
@@ -55,6 +56,7 @@ ${links([
     { href: '/gold-18.html', label: 'سعر الذهب عيار 18', small: g18 ? `${R.int(g18.sell)} جنيه للجرام` : '' },
     { href: '/euro.html', label: 'سعر اليورو النهاردة', small: `${eurTxt} جنيه` },
     { href: '/poultry.html', label: 'أسعار الدواجن والبيض اليوم', small: `الفراخ البيضاء ${chTxt} جنيه` },
+    { href: '/mobiles.html', label: 'أسعار الموبايلات', small: PH && PH.items && PH.items.length ? `من ${R.int(Math.min(...PH.items.map((x) => x.price)))} جنيه` : '' },
     { href: '/sources.html', label: 'المصادر ومنهجية التحديث', small: 'مين المصدر وكل قد إيه بيتحدث' },
   ])}
 <h2>إزاي بنجيب الأرقام</h2>
@@ -216,7 +218,7 @@ function sourcesPage() {
     ['الذهب عيار 21', P.gold21], ['الذهب عيار 24', P.gold24], ['الذهب عيار 18', P.gold18],
   ].filter(([, v]) => v).map(([label, v]) => `<tr><td>${label}</td><td><a href="${v.source.url}" target="_blank" rel="nofollow noopener">${v.source.name}</a></td><td><time datetime="${R.iso(v.read_at)}">${R.arStamp(v.read_at)}</time></td><td>${R.badge(v.live, R.ageHours(v.read_at, NOW))}</td></tr>`).join('');
   const farm = ch && ch.farm, shop = ch && ch.shop, egs = ew && ew.shop;
-  const rows2 = [['الدواجن (سعر المزرعة)', farm], ['الدواجن (سعر المحل)', shop], ['البيض (سعر المحل)', egs]].filter(([, v]) => v).map(([label, v]) => `<tr><td>${label}</td><td><a href="${v.source.url}" target="_blank" rel="nofollow noopener">${v.source.name}</a></td><td><time datetime="${R.iso(v.read_at)}">${R.arStamp(v.read_at)}</time></td><td>${R.badge(v.live, R.ageHours(v.read_at, NOW))}</td></tr>`).join('');
+  const rows2 = [['الدواجن (سعر المزرعة)', farm], ['الدواجن (سعر المحل)', shop], ['البيض (سعر المحل)', egs], ['موبايلات سامسونج', PH && { source: PH.source, read_at: PH.read_at, live: PH.live }]].filter(([, v]) => v).map(([label, v]) => `<tr><td>${label}</td><td><a href="${v.source.url}" target="_blank" rel="nofollow noopener">${v.source.name}</a></td><td><time datetime="${R.iso(v.read_at)}">${R.arStamp(v.read_at)}</time></td><td>${R.badge(v.live, R.ageHours(v.read_at, NOW))}</td></tr>`).join('');
   const title = `المصادر ومنهجية تحديث الأسعار | ${R.SITE.name}`;
   const desc = 'من أين تأتي أسعار الدولار والذهب والدواجن والبيض في هذه الصفحة، ووقت آخر قراءة لكل مصدر، وما يحدث لو وقع مصدر.';
   const body = `
@@ -244,12 +246,77 @@ function notFound() {
   return `<h1>الصفحة غير موجودة</h1>`;
 }
 
+
+// ---------- mobiles ----------
+function mobilesPage() {
+  if (!PH || !PH.items || !PH.items.length) return null;
+  const items = [...PH.items].sort((a, b) => a.price - b.price);
+  const low = items[0], high = items[items.length - 1];
+  const live = PH.live;
+  const title = `أسعار موبايلات سامسونج في مصر ${D}.. من ${R.int(low.price)} جنيه`;
+  const rows = items.map((p) => `<tr>
+<td>${p.name}</td>
+<td class="n"><strong>${R.int(p.price)}</strong> جنيه</td>
+<td>${PH.source.name}</td>
+<td><time datetime="${R.iso(PH.read_at)}">${R.arStamp(PH.read_at)}</time></td>
+<td><a class="buy" href="${p.url}" target="_blank" rel="nofollow noopener">صفحة المنتج</a></td>
+</tr>`).join('');
+  const body = `
+<h1>أسعار موبايلات سامسونج في مصر ${D}</h1>
+<p class="lead">أرخص موبايل على متجر سامسونج مصر النهاردة <strong>${low.name}</strong> بـ <strong>${R.int(low.price)} جنيه</strong>، وأغلى واحد <strong>${high.name}</strong> بـ ${R.int(high.price)} جنيه. الأرقام دي أسعار متجر سامسونج الرسمي، وكل سطر جنبه وقت القراءة ولينك صفحة المنتج.</p>
+${pageStamp(NOW)}
+${!live ? note('متجر سامسونج لم يستجب في آخر قراءة، فالأرقام المعروضة هي آخر أسعار صحيحة مسجّلة مع وقتها، وليست أسعارًا لحظية.', true) : ''}
+<div class="grid two">
+${card({ title: 'أرخص موبايل', value: R.int(low.price), sub: low.name, srcName: PH.source.name, srcUrl: PH.source.url, readAt: PH.read_at, live, ageH: R.ageHours(PH.read_at, NOW) })}
+${card({ title: 'أغلى موبايل', value: R.int(high.price), sub: high.name, srcName: PH.source.name, srcUrl: PH.source.url, readAt: PH.read_at, live, ageH: R.ageHours(PH.read_at, NOW) })}
+</div>
+<h2>أسعار الموبايلات على متجر سامسونج مصر</h2>
+<table class="prices">
+<tr><th>الموديل</th><th>السعر</th><th>المتجر</th><th>وقت القراءة</th><th>المنتج</th></tr>
+${rows}
+</table>
+<p class="stamp">المصدر: <a href="${PH.source.url}" target="_blank" rel="nofollow noopener">${PH.source.name}</a> · وقت القراءة: <time datetime="${R.iso(PH.read_at)}">${R.arStamp(PH.read_at)}</time></p>
+${note('الأسعار دي من متجر سامسونج مصر الرسمي بس. مش مقارنة بين متاجر، ومفيش سعر من متجر تاني على الصفحة دي. السعر النهائي عند الشراء هو اللي يظهر في صفحة المنتج، وممكن يختلف لو فيه عرض أو تقسيط.')}
+<h2>قبل ما تشتري</h2>
+<p>السعر اللي فوق سعر الجهاز على المتجر الرسمي، ومش شامل أي عرض تقسيط أو كوبون. اضغط على «صفحة المنتج» تشوف السعر الحالي والمواصفات والمخزون عند سامسونج نفسها.</p>
+<h2>صفحات تانية</h2>
+${links([
+    { href: '/', label: 'الرئيسية', small: 'الدولار والذهب والدواجن' },
+    { href: '/dollar.html', label: 'سعر الدولار النهاردة', small: `${usdTxt} جنيه` },
+    { href: '/gold-21.html', label: 'سعر الذهب عيار 21', small: `${g21Txt} جنيه` },
+    { href: '/sources.html', label: 'المصادر', small: 'وقت آخر قراءة' },
+  ])}
+`;
+  const desc = `أسعار موبايلات سامسونج في مصر ${D}: ${items.length} موديل بسعر المتجر الرسمي، من ${R.int(low.price)} جنيه لـ ${low.name}. كل سعر مع وقت قراءته ولينك المنتج.`;
+  const schema = [
+    R.webPageSchema({ title, desc, slug: '/mobiles.html', modified: R.iso(NOW), name: title }),
+    {
+      '@context': 'https://schema.org',
+      '@type': 'ItemList',
+      name: 'أسعار موبايلات سامسونج في مصر',
+      numberOfItems: items.length,
+      itemListElement: items.map((p, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        item: {
+          '@type': 'Product',
+          name: p.name,
+          url: p.url,
+          offers: { '@type': 'Offer', price: String(p.price), priceCurrency: 'EGP', availability: 'https://schema.org/InStock', seller: { '@type': 'Organization', name: PH.source.name, url: PH.source.url } },
+        },
+      })),
+    },
+    R.breadcrumbs([{ name: 'الرئيسية', href: '/' }, { name: 'الموبايلات', href: '/mobiles.html' }]),
+  ];
+  return page('/mobiles.html', R.shell({ title: `${title} | ${R.SITE.name}`, desc, slug: '/mobiles.html', navLabel: 'الموبايلات', body, schema }), { title: 'الموبايلات', href: '/mobiles.html', priority: '0.8' });
+}
+
 // ---------- write ----------
 homePage();
 fxPage({ slug: '/dollar.html', base: 'USD', key: 'usd', cbe: 'usd_cbe', name: 'الدولار الأمريكي', short: 'دولار', phrase: 'سعر الدولار النهاردة', nav: 'الدولار' });
 fxPage({ slug: '/euro.html', base: 'EUR', key: 'eur', cbe: 'eur_cbe', name: 'اليورو', short: 'يورو', phrase: 'سعر اليورو النهاردة', nav: '' });
 goldPage('21'); goldPage('24'); goldPage('18');
-poultryPage(); sourcesPage();
+poultryPage(); mobilesPage(); sourcesPage();
 
 
 fs.rmSync(OUT, { recursive: true, force: true });

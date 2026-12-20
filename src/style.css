@@ -63,3 +63,6 @@ ul.miss li{margin-bottom:6px}
   :root{--bg:#0e1418;--card:#151d23;--ink:#eef3f5;--ink2:#b3c0c8;--ink3:#8b9aa3;--line:#243038;--green:#3fbf9f;--green-bg:#12312a;--amber:#e0b062;--amber-bg:#33270f;--gold:#e0b062}
   .note{background:var(--card)}
 }
+
+a.buy{display:inline-block;border:1px solid var(--line);border-radius:8px;padding:3px 9px;font-size:12.5px;white-space:nowrap;background:var(--card)}
+table.prices td:last-child{white-space:nowrap}

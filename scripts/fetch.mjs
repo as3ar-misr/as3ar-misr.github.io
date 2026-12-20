@@ -144,6 +144,7 @@ async function parseEr(base) {
 const now = new Date().toISOString();
 const prev = loadPrev();
 const prices = prev.prices || {};
+let phones = prev.phones || null;
 const log = [];
 
 function put(key, entry, sourceName, sourceUrl) {
@@ -187,6 +188,40 @@ try {
   put('eur', { value: eur.value, source_updated: eur.updated }, 'ExchangeRate-API', 'https://www.exchangerate-api.com/');
 } catch (e) { fail('eur', e.message); }
 
+
+
+// ---- Samsung Egypt official store: smartphone list with JSON-LD offers ----
+function parseSamsungPhones(html) {
+  const blocks = [...html.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map((m) => m[1]);
+  const out = [];
+  const walk = (o) => {
+    if (Array.isArray(o)) return o.forEach(walk);
+    if (o && typeof o === 'object') {
+      if (o['@type'] === 'Product' && o.offers && o.offers.price) {
+        out.push({
+          name: String(o.name || '').trim(),
+          price: Number(o.offers.price),
+          currency: o.offers.priceCurrency || 'EGP',
+          url: o.url || o.offers.url || '',
+          availability: o.offers.availability || '',
+        });
+      }
+      Object.values(o).forEach(walk);
+    }
+  };
+  for (const b of blocks) { try { walk(JSON.parse(b)); } catch { /* skip bad block */ } }
+  return out.filter((p) => p.name && p.price > 0);
+}
+try {
+  const html = await get('https://www.samsung.com/eg/smartphones/all-smartphones/');
+  const items = parseSamsungPhones(html);
+  if (!items.length) throw new Error('samsung: no offers in JSON-LD');
+  phones = { read_at: now, live: true, source: { name: 'متجر سامسونج مصر', url: 'https://www.samsung.com/eg/smartphones/all-smartphones/' }, items };
+  console.log(`ok   phones = ${items.length} models (متجر سامسونج مصر)`);
+} catch (e) {
+  if (phones && phones.items && phones.items.length) { phones.live = false; phones.last_error = e.message; console.log(`FAIL phones: ${e.message} -> keeping last known from ${phones.read_at}`); }
+  else console.log(`FAIL phones: ${e.message} -> nothing to show`);
+}
 
 // ---- Poultry & eggs (two named sources: farm gate + shop) ----
 const markets = prev.markets || {};
@@ -259,7 +294,7 @@ try {
 } catch (e) { for (const [key] of Object.values(mapEggs)) failPart(key, 'shop', e.message); }
 
 
-fs.writeFileSync(DATA, JSON.stringify({ generated_at: now, prices, markets }, null, 2));
+fs.writeFileSync(DATA, JSON.stringify({ generated_at: now, prices, markets, phones }, null, 2));
 console.log(log.join('\n'));
 console.log(mlog.join('\n'));
 console.log(`\nwrote ${DATA} at ${now}`);
