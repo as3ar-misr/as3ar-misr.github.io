@@ -92,12 +92,12 @@ export function shell({ title, desc, slug, body, schema, navLabel }) {
 <meta name="twitter:image" content="https://as3ar-misr.github.io/assets/og.png">
 <meta name="theme-color" content="#0e7c66">
 <style>${CSS}</style>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='7' fill='%230e7c66'/%3E%3Cpath d='M6.6 15.6l4.3-4.9 2.5 2.4 3.9-4.4' fill='none' stroke='%23ffffff' stroke-width='2.3' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='17.6' cy='8.4' r='1.7' fill='%23f2c14e'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='7' fill='%230e7c66'/%3E%3Cpath d='M6.2 15.9l4.6-5.2 2.6 2.5 4.2-4.8' fill='none' stroke='%23ffffff' stroke-width='2.7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='17.8' cy='8.2' r='1.9' fill='%23f2c14e'/%3E%3C/svg%3E" type="image/svg+xml">
 ${schema ? `<script type="application/ld+json">${JSON.stringify(schema)}</script>` : ''}
 </head>
 <body>
 <header class="site"><div class="wrap">
-<a class="brand" href="/"><svg class="mark" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><rect width="24" height="24" rx="7" fill="#0e7c66"/><path d="M6.6 15.6l4.3-4.9 2.5 2.4 3.9-4.4" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="17.6" cy="8.4" r="1.7" fill="#f2c14e"/></svg><span class="wm">${SITE.name}</span></a>
+<a class="brand" href="/"><svg class="mark" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><rect width="24" height="24" rx="7" fill="#0e7c66"/><path d="M6.2 15.9l4.6-5.2 2.6 2.5 4.2-4.8" fill="none" stroke="#ffffff" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="17.8" cy="8.2" r="1.9" fill="#f2c14e"/></svg><span class="wm">${SITE.name}</span></a>
 <nav class="top">${navHtml}</nav>
 </div></header>
 <main class="wrap">
