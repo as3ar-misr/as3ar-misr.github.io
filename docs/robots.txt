@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hesham-osama.github.io/as3ar-misr/sitemap.xml
+Sitemap: https://as3ar-misr.surge.sh/sitemap.xml

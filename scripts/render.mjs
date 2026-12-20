@@ -5,7 +5,7 @@ const SRC = path.resolve(new URL('..', import.meta.url).pathname, 'src');
 const CSS = fs.readFileSync(path.join(SRC, 'style.css'), 'utf8');
 const JS = fs.readFileSync(path.join(SRC, 'app.js'), 'utf8');
 export const SITE = {
-  name: 'أسعار مصر',
+  name: 'اسعار مصر',
   url: process.env.SITE_URL || 'https://as3ar-misr.surge.sh',
   tagline: 'أسعار الدولار والذهب والدواجن والبيض في مصر',
 };
