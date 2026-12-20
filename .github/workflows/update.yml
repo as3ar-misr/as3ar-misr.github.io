@@ -33,7 +33,8 @@ jobs:
           git commit -m "تحديث الأسعار $(date -u +'%Y-%m-%d %H:%M UTC')"
           ok=0
           for i in 1 2 3; do
-            if git pull --rebase --autostash origin main && git push; then ok=1; break; fi
+            git rebase --abort 2>/dev/null || true
+            if git pull --rebase -X theirs --autostash origin main && git push; then ok=1; break; fi
             sleep 5
           done
           [ "$ok" = 1 ]
