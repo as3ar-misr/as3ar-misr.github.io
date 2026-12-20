@@ -12,10 +12,11 @@ a{color:var(--green);text-decoration:none}
 a:hover{text-decoration:underline}
 .wrap{max-width:760px;margin:0 auto;padding:0 16px}
 header.site{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
-header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px}
-.brand{display:flex;align-items:center;gap:8px;font-weight:700;font-size:18px;color:var(--ink)}
+header.site .wrap{display:flex;align-items:center;gap:10px;height:56px}
+.brand{display:flex;align-items:center;gap:7px;font-weight:700;font-size:17px;color:var(--ink);flex:0 0 auto;white-space:nowrap}
 .brand span.dot{width:10px;height:10px;border-radius:50%;background:var(--green);display:inline-block}
-nav.top{display:flex;gap:14px;font-size:14px;overflow-x:auto;white-space:nowrap}
+nav.top{display:flex;gap:13px;font-size:13.5px;overflow-x:auto;white-space:nowrap;flex:1 1 auto;min-width:0;scrollbar-width:none}
+nav.top::-webkit-scrollbar{display:none}
 nav.top a{color:var(--ink2)}
 h1{font-size:clamp(22px,5.4vw,30px);line-height:1.35;margin:22px 0 6px}
 h2{font-size:clamp(18px,4.4vw,22px);margin:28px 0 10px}
@@ -27,8 +28,8 @@ p.lead{font-size:17px;color:var(--ink2)}
 @media(min-width:620px){.grid.two{grid-template-columns:1fr 1fr}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
 .card h3{margin:0 0 10px;font-size:15px;font-weight:600;color:var(--ink2)}
-.card .big{font-size:clamp(28px,7.5vw,36px);font-weight:700;line-height:1.1;letter-spacing:-.5px}
-.card .big .cur{font-size:15px;font-weight:500;color:var(--ink3);margin-inline-start:6px}
+.card .big{display:flex;align-items:baseline;gap:6px;font-size:clamp(28px,7.5vw,36px);font-weight:700;line-height:1.1;letter-spacing:-.5px}
+.card .big .cur{font-size:15px;font-weight:500;color:var(--ink3)}
 .card .sub{font-size:13.5px;color:var(--ink2);margin-top:6px}
 .card .src{font-size:12.5px;color:var(--ink3);margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}
 .card.gold{border-color:#e8dcc6}

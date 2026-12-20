@@ -19,6 +19,7 @@ const eurTxt = eur ? R.nf(eur.value, 2) : '—';
 const g21Txt = g21 ? R.int(g21.sell) : '—';
 const chTxt = ch && ch.farm ? R.int(ch.farm.value) : '—';
 
+const rng = (a, b) => `<span class="num">${R.int(a)}–${R.int(b)}</span>`;
 const allPages = [];
 function page(slug, html, extra = {}) {
   allPages.push({ slug, html, ...extra });
@@ -34,8 +35,8 @@ function homePage() {
     g24 && card({ cls: 'gold', title: 'جرام الذهب عيار 24', value: R.int(g24.sell), sub: `شراء ${R.int(g24.buy)} جنيه${g24.change ? ` · التغير ${g24.change}` : ''}`, srcName: g24.source.name, srcUrl: g24.source.url, readAt: g24.read_at, live: g24.live, ageH: R.ageHours(g24.read_at, NOW) }),
     g18 && card({ cls: 'gold', title: 'جرام الذهب عيار 18', value: R.int(g18.sell), sub: `شراء ${R.int(g18.buy)} جنيه${g18.change ? ` · التغير ${g18.change}` : ''}`, srcName: g18.source.name, srcUrl: g18.source.url, readAt: g18.read_at, live: g18.live, ageH: R.ageHours(g18.read_at, NOW) }),
     ch && card({ title: 'كيلو الفراخ البيضاء', value: R.int(ch.farm.value), sub: `من المزرعة${ch.farm.announced ? ` (المعلن ${R.int(ch.farm.announced)})` : ''} · في المحل ${ch.shop ? `${R.int(ch.shop.avg)} جنيه` : 'غير متاح'}`, srcName: ch.farm.source.name, srcUrl: ch.farm.source.url, readAt: ch.farm.read_at, live: ch.farm.live, ageH: R.ageHours(ch.farm.read_at, NOW) }),
-    ew && card({ title: 'طبق البيض الأبيض (30 بيضة)', value: R.int(ew.shop.avg), sub: `في المحل ${R.int(ew.shop.low)}–${R.int(ew.shop.high)} جنيه · المزرعة ${R.int(ew.farm.low)}–${R.int(ew.farm.high)}`, srcName: ew.shop.source.name, srcUrl: ew.shop.source.url, readAt: ew.shop.read_at, live: ew.shop.live, ageH: R.ageHours(ew.shop.read_at, NOW) }),
-    er && card({ title: 'طبق البيض الأحمر (30 بيضة)', value: R.int(er.shop.avg), sub: `في المحل ${R.int(er.shop.low)}–${R.int(er.shop.high)} جنيه · المزرعة ${R.int(er.farm.low)}–${R.int(er.farm.high)}`, srcName: er.shop.source.name, srcUrl: er.shop.source.url, readAt: er.shop.read_at, live: er.shop.live, ageH: R.ageHours(er.shop.read_at, NOW) }),
+    ew && card({ title: 'طبق البيض الأبيض 30 بيضة', value: R.int(ew.shop.avg), sub: `في المحل ${rng(ew.shop.low, ew.shop.high)} جنيه · المزرعة ${rng(ew.farm.low, ew.farm.high)}`, srcName: ew.shop.source.name, srcUrl: ew.shop.source.url, readAt: ew.shop.read_at, live: ew.shop.live, ageH: R.ageHours(ew.shop.read_at, NOW) }),
+    er && card({ title: 'طبق البيض الأحمر 30 بيضة', value: R.int(er.shop.avg), sub: `في المحل ${rng(er.shop.low, er.shop.high)} جنيه · المزرعة ${rng(er.farm.low, er.farm.high)}`, srcName: er.shop.source.name, srcUrl: er.shop.source.url, readAt: er.shop.read_at, live: er.shop.live, ageH: R.ageHours(er.shop.read_at, NOW) }),
   ].filter(Boolean).join('\n');
 
   const body = `
@@ -157,12 +158,12 @@ ${links(others.map((x) => ({ href: `/gold-${x}.html`, label: `سعر الذهب 
 
 // ---------- poultry & eggs ----------
 function poultryPage() {
-  const items = [['chicken_white', 'الفراخ البيضاء'], ['sasso', 'فراخ ساسو'], ['mothers', 'الأمهات'], ['baladi', 'البلدي'], ['eggs_white', 'بيض أبيض (طبق 30)'], ['eggs_red', 'بيض أحمر (طبق 30)']];
+  const items = [['chicken_white', 'الفراخ البيضاء'], ['sasso', 'فراخ ساسو'], ['mothers', 'الأمهات'], ['baladi', 'البلدي'], ['eggs_white', 'بيض أبيض — طبق 30 بيضة'], ['eggs_red', 'بيض أحمر — طبق 30 بيضة']];
   const rows = items.map(([key, label]) => {
     const it = M[key];
     if (!it) return '';
-    const farm = it.farm ? (it.farm.value ? R.int(it.farm.value) : `${R.int(it.farm.low)}–${R.int(it.farm.high)}`) : '—';
-    const shop = it.shop ? `${R.int(it.shop.avg)} (${R.int(it.shop.low)}–${R.int(it.shop.high)})` : '—';
+    const farm = it.farm ? (it.farm.value ? R.int(it.farm.value) : rng(it.farm.low, it.farm.high)) : '—';
+    const shop = it.shop ? `${R.int(it.shop.avg)} <span class="num">(${R.int(it.shop.low)}–${R.int(it.shop.high)})</span>` : '—';
     return `<tr><td>${label}</td><td class="n">${farm}</td><td class="n">${shop}</td></tr>`;
   }).join('');
   const v = ch && ch.farm ? R.int(ch.farm.value) : '—';
@@ -173,8 +174,8 @@ function poultryPage() {
 ${pageStamp(NOW)}
 <div class="grid two">
 ${ch ? card({ title: 'كيلو الفراخ البيضاء', value: R.int(ch.farm.value), sub: `من المزرعة${ch.farm.announced ? ` (المعلن ${R.int(ch.farm.announced)})` : ''}${ch.shop ? ` · في المحل ${R.int(ch.shop.avg)} جنيه` : ''}`, srcName: ch.farm.source.name, srcUrl: ch.farm.source.url, readAt: ch.farm.read_at, live: ch.farm.live, ageH: R.ageHours(ch.farm.read_at, NOW) }) : ''}
-${ew ? card({ title: 'طبق البيض الأبيض (30 بيضة)', value: R.int(ew.shop.avg), sub: `في المحل ${R.int(ew.shop.low)}–${R.int(ew.shop.high)} جنيه · المزرعة ${R.int(ew.farm.low)}–${R.int(ew.farm.high)}`, srcName: ew.shop.source.name, srcUrl: ew.shop.source.url, readAt: ew.shop.read_at, live: ew.shop.live, ageH: R.ageHours(ew.shop.read_at, NOW) }) : ''}
-${er ? card({ title: 'طبق البيض الأحمر (30 بيضة)', value: R.int(er.shop.avg), sub: `في المحل ${R.int(er.shop.low)}–${R.int(er.shop.high)} جنيه · المزرعة ${R.int(er.farm.low)}–${R.int(er.farm.high)}`, srcName: er.shop.source.name, srcUrl: er.shop.source.url, readAt: er.shop.read_at, live: er.shop.live, ageH: R.ageHours(er.shop.read_at, NOW) }) : ''}
+${ew ? card({ title: 'طبق البيض الأبيض 30 بيضة', value: R.int(ew.shop.avg), sub: `في المحل ${rng(ew.shop.low, ew.shop.high)} جنيه · المزرعة ${rng(ew.farm.low, ew.farm.high)}`, srcName: ew.shop.source.name, srcUrl: ew.shop.source.url, readAt: ew.shop.read_at, live: ew.shop.live, ageH: R.ageHours(ew.shop.read_at, NOW) }) : ''}
+${er ? card({ title: 'طبق البيض الأحمر 30 بيضة', value: R.int(er.shop.avg), sub: `في المحل ${rng(er.shop.low, er.shop.high)} جنيه · المزرعة ${rng(er.farm.low, er.farm.high)}`, srcName: er.shop.source.name, srcUrl: er.shop.source.url, readAt: er.shop.read_at, live: er.shop.live, ageH: R.ageHours(er.shop.read_at, NOW) }) : ''}
 </div>
 <h2>أسعار الدواجن والبيض اليوم — سعر المزرعة وسعر المحل</h2>
 <table class="prices">
@@ -200,7 +201,7 @@ ${links([
   const schema = [
     R.webPageSchema({ title, desc, slug: '/poultry.html', modified: R.iso(NOW), name: title }),
     ch && ch.farm ? R.priceSchema({ name: 'كيلو الفراخ البيضاء في مصر', slug: '/poultry.html', modified: R.iso(ch.farm.read_at), price: ch.farm.value, source: ch.farm.source, unitText: 'كيلو' }) : null,
-    ew && ew.shop ? R.priceSchema({ name: 'طبق البيض الأبيض (30 بيضة)', slug: '/poultry.html', modified: R.iso(ew.shop.read_at), price: ew.shop.avg, source: ew.shop.source, unitText: 'طبق' }) : null,
+    ew && ew.shop ? R.priceSchema({ name: 'طبق البيض الأبيض 30 بيضة', slug: '/poultry.html', modified: R.iso(ew.shop.read_at), price: ew.shop.avg, source: ew.shop.source, unitText: 'طبق' }) : null,
     R.breadcrumbs([{ name: 'الرئيسية', href: '/' }, { name: 'الدواجن والبيض', href: '/poultry.html' }]),
   ].filter(Boolean);
   return page('/poultry.html', R.shell({ title: `${title} | ${R.SITE.name}`, desc, slug: '/poultry.html', navLabel: 'الدواجن والبيض', body, schema }), { title: 'الدواجن والبيض', href: '/poultry.html', priority: '0.9' });

@@ -28,10 +28,11 @@ a{color:var(--green);text-decoration:none}
 a:hover{text-decoration:underline}
 .wrap{max-width:760px;margin:0 auto;padding:0 16px}
 header.site{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
-header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px}
-.brand{display:flex;align-items:center;gap:8px;font-weight:700;font-size:18px;color:var(--ink)}
+header.site .wrap{display:flex;align-items:center;gap:10px;height:56px}
+.brand{display:flex;align-items:center;gap:7px;font-weight:700;font-size:17px;color:var(--ink);flex:0 0 auto;white-space:nowrap}
 .brand span.dot{width:10px;height:10px;border-radius:50%;background:var(--green);display:inline-block}
-nav.top{display:flex;gap:14px;font-size:14px;overflow-x:auto;white-space:nowrap}
+nav.top{display:flex;gap:13px;font-size:13.5px;overflow-x:auto;white-space:nowrap;flex:1 1 auto;min-width:0;scrollbar-width:none}
+nav.top::-webkit-scrollbar{display:none}
 nav.top a{color:var(--ink2)}
 h1{font-size:clamp(22px,5.4vw,30px);line-height:1.35;margin:22px 0 6px}
 h2{font-size:clamp(18px,4.4vw,22px);margin:28px 0 10px}
@@ -43,8 +44,8 @@ p.lead{font-size:17px;color:var(--ink2)}
 @media(min-width:620px){.grid.two{grid-template-columns:1fr 1fr}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
 .card h3{margin:0 0 10px;font-size:15px;font-weight:600;color:var(--ink2)}
-.card .big{font-size:clamp(28px,7.5vw,36px);font-weight:700;line-height:1.1;letter-spacing:-.5px}
-.card .big .cur{font-size:15px;font-weight:500;color:var(--ink3);margin-inline-start:6px}
+.card .big{display:flex;align-items:baseline;gap:6px;font-size:clamp(28px,7.5vw,36px);font-weight:700;line-height:1.1;letter-spacing:-.5px}
+.card .big .cur{font-size:15px;font-weight:500;color:var(--ink3)}
 .card .sub{font-size:13.5px;color:var(--ink2);margin-top:6px}
 .card .src{font-size:12.5px;color:var(--ink3);margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}
 .card.gold{border-color:#e8dcc6}
@@ -70,7 +71,7 @@ footer.site p{color:var(--ink3);font-size:13px}
 .faq dd{margin:4px 0 0;color:var(--ink2);font-size:15px}
 </style>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebPage","name":"سعر اليورو النهاردة الأحد 20 ديسمبر 2026.. 57.83 جنيه","headline":"سعر اليورو النهاردة الأحد 20 ديسمبر 2026.. 57.83 جنيه","description":"اليورو بـ 57.83 جنيه مصري النهاردة الأحد 20 ديسمبر 2026. السعر من ExchangeRate-API مع وقت القراءة، وسعر البنك المركزي المصري شراء وبيع.","url":"https://hesham-osama.github.io/as3ar-misr/euro.html","inLanguage":"ar-EG","dateModified":"2026-12-20T02:13:17.774Z","isPartOf":{"@type":"WebSite","name":"أسعار مصر","url":"https://hesham-osama.github.io/as3ar-misr"},"publisher":{"@type":"Organization","name":"أسعار مصر","url":"https://hesham-osama.github.io/as3ar-misr"}},{"@context":"https://schema.org","@type":"Product","name":"اليورو بالجنيه المصري","url":"https://hesham-osama.github.io/as3ar-misr/euro.html","description":"اليورو بالجنيه المصري — السعر بالجنيه المصري كما نشره ExchangeRate-API، مقروء في 2026-12-20T02:13:17.774Z.","additionalProperty":[{"@type":"PropertyValue","name":"العملة","value":"EGP"}],"offers":{"@type":"Offer","price":"57.827584","priceCurrency":"EGP","availability":"https://schema.org/InStock","priceValidUntil":"2026-12-20","seller":{"@type":"Organization","name":"ExchangeRate-API","url":"https://www.exchangerate-api.com/"},"eligibleQuantity":{"@type":"QuantitativeValue","unitText":"جنيه مصري"}}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://hesham-osama.github.io/as3ar-misr/"},{"@type":"ListItem","position":2,"name":"سعر اليورو النهاردة","item":"https://hesham-osama.github.io/as3ar-misr/euro.html"}]}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebPage","name":"سعر اليورو النهاردة الأحد 20 ديسمبر 2026.. 57.83 جنيه","headline":"سعر اليورو النهاردة الأحد 20 ديسمبر 2026.. 57.83 جنيه","description":"اليورو بـ 57.83 جنيه مصري النهاردة الأحد 20 ديسمبر 2026. السعر من ExchangeRate-API مع وقت القراءة، وسعر البنك المركزي المصري شراء وبيع.","url":"https://hesham-osama.github.io/as3ar-misr/euro.html","inLanguage":"ar-EG","dateModified":"2026-12-20T02:07:52.116Z","isPartOf":{"@type":"WebSite","name":"أسعار مصر","url":"https://hesham-osama.github.io/as3ar-misr"},"publisher":{"@type":"Organization","name":"أسعار مصر","url":"https://hesham-osama.github.io/as3ar-misr"}},{"@context":"https://schema.org","@type":"Product","name":"اليورو بالجنيه المصري","url":"https://hesham-osama.github.io/as3ar-misr/euro.html","description":"اليورو بالجنيه المصري — السعر بالجنيه المصري كما نشره ExchangeRate-API، مقروء في 2026-12-20T02:07:52.116Z.","additionalProperty":[{"@type":"PropertyValue","name":"العملة","value":"EGP"}],"offers":{"@type":"Offer","price":"57.827584","priceCurrency":"EGP","availability":"https://schema.org/InStock","priceValidUntil":"2026-12-20","seller":{"@type":"Organization","name":"ExchangeRate-API","url":"https://www.exchangerate-api.com/"},"eligibleQuantity":{"@type":"QuantitativeValue","unitText":"جنيه مصري"}}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://hesham-osama.github.io/as3ar-misr/"},{"@type":"ListItem","position":2,"name":"سعر اليورو النهاردة","item":"https://hesham-osama.github.io/as3ar-misr/euro.html"}]}]</script>
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -80,19 +81,19 @@ footer.site p{color:var(--ink3);font-size:13px}
 <main class="wrap">
 
 <h1>سعر اليورو النهاردة الأحد 20 ديسمبر 2026</h1>
-<p class="lead">اليورو بـ <strong>57.83 جنيه</strong> مصري حسب ExchangeRate-API (وقت القراءة: الأحد 20 ديسمبر 2026، 4:13 ص). والسعر الرسمي في البنك المركزي المصري 57.7100 جنيه شراء و58.0605 جنيه بيع.</p>
-<p class="stamp">آخر تحديث لهذه الصفحة: <time datetime="2026-12-20T02:13:17.774Z">الأحد 20 ديسمبر 2026، 4:13 ص</time> بتوقيت القاهرة.</p>
+<p class="lead">اليورو بـ <strong>57.83 جنيه</strong> مصري حسب ExchangeRate-API (وقت القراءة: الأحد 20 ديسمبر 2026، 4:07 ص). والسعر الرسمي في البنك المركزي المصري 57.7100 جنيه شراء و58.0605 جنيه بيع.</p>
+<p class="stamp">آخر تحديث لهذه الصفحة: <time datetime="2026-12-20T02:07:52.116Z">الأحد 20 ديسمبر 2026، 4:07 ص</time> بتوقيت القاهرة.</p>
 <div class="grid two">
 <div class="card ">
 <h3>اليورو مقابل الجنيه المصري</h3>
 <div class="big"><span class="num"><span data-fx="EUR">57.83</span></span><span class="cur">جنيه</span></div>
 <div class="sub">البنك المركزي: 57.7100 شراء / 58.0605 بيع</div>
 
-<div class="src"><span class="badge live" data-fx-badge="EUR"><i></i>مباشر</span> · المصدر: <a href="https://www.exchangerate-api.com/" target="_blank" rel="nofollow noopener">ExchangeRate-API</a><br>وقت القراءة: <time datetime="2026-12-20T02:13:17.774Z">الأحد 20 ديسمبر 2026، 4:13 ص</time></div>
+<div class="src"><span class="badge live" data-fx-badge="EUR"><i></i>مباشر</span> · المصدر: <a href="https://www.exchangerate-api.com/" target="_blank" rel="nofollow noopener">ExchangeRate-API</a><br>وقت القراءة: <time datetime="2026-12-20T02:07:52.116Z">الأحد 20 ديسمبر 2026، 4:07 ص</time></div>
 </div>
 </div>
 <h2>سعر اليورو النهاردة — التفاصيل</h2>
-<table class="prices"><tr><th>السعر</th><th>القيمة</th><th>وقت القراءة والمصدر</th></tr><tr><td>سعر السوق (ExchangeRate-API)</td><td class="n"><span class="num" data-fx="EUR">57.83</span> جنيه</td><td><span class="badge live"><i></i>مباشر</span> المصدر: <a href="https://www.exchangerate-api.com/" target="_blank" rel="nofollow noopener">ExchangeRate-API</a> · وقت القراءة: <time datetime="2026-12-20T02:13:17.774Z">الأحد 20 ديسمبر 2026، 4:13 ص</time> · توقيت المصدر: الأحد 20 ديسمبر 2026، 2:02 ص</td></tr><tr><td>البنك المركزي المصري — شراء</td><td class="n">57.7100 جنيه</td><td><span class="badge live"><i></i>مباشر</span> المصدر: <a href="https://www.cbe.org.eg/en/economic-research/statistics/exchange-rates" target="_blank" rel="nofollow noopener">البنك المركزي المصري</a> · وقت القراءة: <time datetime="2026-12-20T02:13:17.774Z">الأحد 20 ديسمبر 2026، 4:13 ص</time> · توقيت المصدر: الخميس 17 ديسمبر 2026، 12:00 م</td></tr><tr><td>البنك المركزي المصري — بيع</td><td class="n">58.0605 جنيه</td><td><span class="badge live"><i></i>مباشر</span> المصدر: <a href="https://www.cbe.org.eg/en/economic-research/statistics/exchange-rates" target="_blank" rel="nofollow noopener">البنك المركزي المصري</a> · وقت القراءة: <time datetime="2026-12-20T02:13:17.774Z">الأحد 20 ديسمبر 2026، 4:13 ص</time> · توقيت المصدر: الخميس 17 ديسمبر 2026، 12:00 م</td></tr></table>
+<table class="prices"><tr><th>السعر</th><th>القيمة</th><th>وقت القراءة والمصدر</th></tr><tr><td>سعر السوق (ExchangeRate-API)</td><td class="n"><span class="num" data-fx="EUR">57.83</span> جنيه</td><td><span class="badge live"><i></i>مباشر</span> المصدر: <a href="https://www.exchangerate-api.com/" target="_blank" rel="nofollow noopener">ExchangeRate-API</a> · وقت القراءة: <time datetime="2026-12-20T02:07:52.116Z">الأحد 20 ديسمبر 2026، 4:07 ص</time> · توقيت المصدر: الأحد 20 ديسمبر 2026، 2:02 ص</td></tr><tr><td>البنك المركزي المصري — شراء</td><td class="n">57.7100 جنيه</td><td><span class="badge live"><i></i>مباشر</span> المصدر: <a href="https://www.cbe.org.eg/en/economic-research/statistics/exchange-rates" target="_blank" rel="nofollow noopener">البنك المركزي المصري</a> · وقت القراءة: <time datetime="2026-12-20T02:07:52.116Z">الأحد 20 ديسمبر 2026، 4:07 ص</time> · توقيت المصدر: الخميس 17 ديسمبر 2026، 12:00 م</td></tr><tr><td>البنك المركزي المصري — بيع</td><td class="n">58.0605 جنيه</td><td><span class="badge live"><i></i>مباشر</span> المصدر: <a href="https://www.cbe.org.eg/en/economic-research/statistics/exchange-rates" target="_blank" rel="nofollow noopener">البنك المركزي المصري</a> · وقت القراءة: <time datetime="2026-12-20T02:07:52.116Z">الأحد 20 ديسمبر 2026، 4:07 ص</time> · توقيت المصدر: الخميس 17 ديسمبر 2026، 12:00 م</td></tr></table>
 
 <h2>ليه فيه رقمين لليورو؟</h2>
 <p>سعر السوق هو الرقم اللي بتتعامل بيه البنوك والصرافات في السوق الحر، وبيتحرك على مدار اليوم. سعر البنك المركزي هو السعر الرسمي المعلن، وبيتحدث في أيام العمل. الفرق بينهم عادة صغير، وبيظهر أكتر وقت التقلبات.</p>
