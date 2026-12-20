@@ -8,8 +8,6 @@ on:
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 concurrency:
   group: prices
@@ -27,7 +25,7 @@ jobs:
         run: node scripts/fetch.mjs
       - name: Build site
         env:
-          SITE_URL: https://hesham-osama.github.io/as3ar-misr
+          SITE_URL: https://as3ar-misr.surge.sh
         run: node scripts/build.mjs
       - name: Commit
         run: |
@@ -45,18 +43,6 @@ jobs:
             sleep 5
           done
           [ "$ok" = 1 ]
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: docs
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
   surge:
     needs: build
     runs-on: ubuntu-latest
