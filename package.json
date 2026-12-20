@@ -1,0 +1,11 @@
+{
+  "name": "as3ar-misr",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "fetch": "node scripts/fetch.mjs",
+    "build": "node scripts/build.mjs",
+    "all": "node scripts/fetch.mjs && node scripts/build.mjs"
+  }
+}

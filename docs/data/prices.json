@@ -1,0 +1,267 @@
+{
+  "site": "https://hesham-osama.github.io/as3ar-misr",
+  "generated_at": "2026-12-20T02:07:52.116Z",
+  "prices": {
+    "gold24": {
+      "sell": 6628.5,
+      "buy": 6571.5,
+      "change": "-0.2%",
+      "source_updated": "2026-12-19T14:36:00+02:00",
+      "currency": "EGP",
+      "source": {
+        "name": "آي صاغة (iSagha)",
+        "url": "https://market.isagha.com/prices"
+      },
+      "read_at": "2026-12-20T02:07:52.116Z",
+      "live": true
+    },
+    "gold21": {
+      "sell": 5800,
+      "buy": 5750,
+      "change": "-0.2%",
+      "source_updated": "2026-12-19T14:36:00+02:00",
+      "currency": "EGP",
+      "source": {
+        "name": "آي صاغة (iSagha)",
+        "url": "https://market.isagha.com/prices"
+      },
+      "read_at": "2026-12-20T02:07:52.116Z",
+      "live": true
+    },
+    "gold18": {
+      "sell": 4971.5,
+      "buy": 4928.5,
+      "change": "-0.2%",
+      "source_updated": "2026-12-19T14:36:00+02:00",
+      "currency": "EGP",
+      "source": {
+        "name": "آي صاغة (iSagha)",
+        "url": "https://market.isagha.com/prices"
+      },
+      "read_at": "2026-12-20T02:07:52.116Z",
+      "live": true
+    },
+    "usd_cbe": {
+      "buy": 54.1014,
+      "sell": 54.2014,
+      "source_updated": "2026-12-17T12:00:00+02:00",
+      "currency": "EGP",
+      "source": {
+        "name": "البنك المركزي المصري",
+        "url": "https://www.cbe.org.eg/en/economic-research/statistics/exchange-rates"
+      },
+      "read_at": "2026-12-20T02:07:52.116Z",
+      "live": true
+    },
+    "eur_cbe": {
+      "buy": 57.71,
+      "sell": 58.0605,
+      "source_updated": "2026-12-17T12:00:00+02:00",
+      "currency": "EGP",
+      "source": {
+        "name": "البنك المركزي المصري",
+        "url": "https://www.cbe.org.eg/en/economic-research/statistics/exchange-rates"
+      },
+      "read_at": "2026-12-20T02:07:52.116Z",
+      "live": true
+    },
+    "usd": {
+      "value": 54.146039,
+      "source_updated": "2026-12-20T00:02:31.000Z",
+      "currency": "EGP",
+      "source": {
+        "name": "ExchangeRate-API",
+        "url": "https://www.exchangerate-api.com/"
+      },
+      "read_at": "2026-12-20T02:07:52.116Z",
+      "live": true
+    },
+    "eur": {
+      "value": 57.827584,
+      "source_updated": "2026-12-20T00:02:31.000Z",
+      "currency": "EGP",
+      "source": {
+        "name": "ExchangeRate-API",
+        "url": "https://www.exchangerate-api.com/"
+      },
+      "read_at": "2026-12-20T02:07:52.116Z",
+      "live": true
+    }
+  },
+  "markets": {
+    "chicken_white": {
+      "label": "الفراخ البيضاء",
+      "unit": "كيلو",
+      "farm": {
+        "value": 63,
+        "announced": 64,
+        "low": null,
+        "high": null,
+        "source": {
+          "name": "بورصة الدواجن (dwajn.net)",
+          "url": "https://dwajn.net/poultry"
+        },
+        "stamp": "الأحد 20 ديسمبر",
+        "read_at": "2026-12-20T02:07:52.116Z",
+        "live": true
+      },
+      "shop": {
+        "low": 85,
+        "high": 91,
+        "avg": 88,
+        "source": {
+          "name": "بورصة لحوم مصر (meatmasr.com)",
+          "url": "https://www.meatmasr.com/poultry/"
+        },
+        "stamp": "الأحد 3:00 م",
+        "read_at": "2026-12-20T02:07:52.116Z",
+        "live": true
+      }
+    },
+    "sasso": {
+      "label": "فراخ ساسو",
+      "unit": "كيلو",
+      "farm": {
+        "value": 85,
+        "announced": 86,
+        "low": null,
+        "high": null,
+        "source": {
+          "name": "بورصة الدواجن (dwajn.net)",
+          "url": "https://dwajn.net/poultry"
+        },
+        "stamp": "الأحد 20 ديسمبر",
+        "read_at": "2026-12-20T02:07:52.116Z",
+        "live": true
+      },
+      "shop": {
+        "low": 85,
+        "high": 86,
+        "avg": 86,
+        "source": {
+          "name": "بورصة لحوم مصر (meatmasr.com)",
+          "url": "https://www.meatmasr.com/poultry/"
+        },
+        "stamp": "الأحد 3:00 م",
+        "read_at": "2026-12-20T02:07:52.116Z",
+        "live": true
+      }
+    },
+    "mothers": {
+      "label": "الأمهات",
+      "unit": "كيلو",
+      "farm": {
+        "value": 58,
+        "announced": 59,
+        "low": null,
+        "high": null,
+        "source": {
+          "name": "بورصة الدواجن (dwajn.net)",
+          "url": "https://dwajn.net/poultry"
+        },
+        "stamp": "الأحد 20 ديسمبر",
+        "read_at": "2026-12-20T02:07:52.116Z",
+        "live": true
+      },
+      "shop": {
+        "low": 58,
+        "high": 59,
+        "avg": 59,
+        "source": {
+          "name": "بورصة لحوم مصر (meatmasr.com)",
+          "url": "https://www.meatmasr.com/poultry/"
+        },
+        "stamp": "الأحد 3:00 م",
+        "read_at": "2026-12-20T02:07:52.116Z",
+        "live": true
+      }
+    },
+    "baladi": {
+      "label": "البلدي",
+      "unit": "كيلو",
+      "farm": {
+        "value": 100,
+        "announced": 101,
+        "low": null,
+        "high": null,
+        "source": {
+          "name": "بورصة الدواجن (dwajn.net)",
+          "url": "https://dwajn.net/poultry"
+        },
+        "stamp": "الأحد 20 ديسمبر",
+        "read_at": "2026-12-20T02:07:52.116Z",
+        "live": true
+      },
+      "shop": {
+        "low": 100,
+        "high": 101,
+        "avg": 101,
+        "source": {
+          "name": "بورصة لحوم مصر (meatmasr.com)",
+          "url": "https://www.meatmasr.com/poultry/"
+        },
+        "stamp": "الأحد 3:00 م",
+        "read_at": "2026-12-20T02:07:52.116Z",
+        "live": true
+      }
+    },
+    "eggs_white": {
+      "label": "بيض أبيض",
+      "unit": "طبق 30 بيضة",
+      "farm": {
+        "value": null,
+        "announced": null,
+        "low": 108,
+        "high": 111,
+        "source": {
+          "name": "بورصة الدواجن (dwajn.net)",
+          "url": "https://dwajn.net/eggs"
+        },
+        "stamp": "الأحد 20 ديسمبر",
+        "read_at": "2026-12-20T02:07:52.116Z",
+        "live": true
+      },
+      "shop": {
+        "low": 108,
+        "high": 111,
+        "avg": 110,
+        "source": {
+          "name": "بورصة لحوم مصر (meatmasr.com)",
+          "url": "https://www.meatmasr.com/eggs/"
+        },
+        "stamp": "الأحد 3:00 م",
+        "read_at": "2026-12-20T02:07:52.116Z",
+        "live": true
+      }
+    },
+    "eggs_red": {
+      "label": "بيض أحمر",
+      "unit": "طبق 30 بيضة",
+      "farm": {
+        "value": null,
+        "announced": null,
+        "low": 118,
+        "high": 121,
+        "source": {
+          "name": "بورصة الدواجن (dwajn.net)",
+          "url": "https://dwajn.net/eggs"
+        },
+        "stamp": "الأحد 20 ديسمبر",
+        "read_at": "2026-12-20T02:07:52.116Z",
+        "live": true
+      },
+      "shop": {
+        "low": 118,
+        "high": 121,
+        "avg": 120,
+        "source": {
+          "name": "بورصة لحوم مصر (meatmasr.com)",
+          "url": "https://www.meatmasr.com/eggs/"
+        },
+        "stamp": "الأحد 3:00 م",
+        "read_at": "2026-12-20T02:07:52.116Z",
+        "live": true
+      }
+    }
+  }
+}
