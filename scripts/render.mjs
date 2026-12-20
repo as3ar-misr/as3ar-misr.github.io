@@ -1,4 +1,9 @@
 // Shared rendering helpers for the أسعار مصر static site.
+import fs from 'node:fs';
+import path from 'node:path';
+const SRC = path.resolve(new URL('..', import.meta.url).pathname, 'src');
+const CSS = fs.readFileSync(path.join(SRC, 'style.css'), 'utf8');
+const JS = fs.readFileSync(path.join(SRC, 'app.js'), 'utf8');
 export const SITE = {
   name: 'أسعار مصر',
   url: process.env.SITE_URL || 'https://as3ar-misr.surge.sh',
@@ -81,7 +86,7 @@ export function shell({ title, desc, slug, body, schema, navLabel }) {
 <meta property="og:url" content="${url}">
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#0e7c66">
-<link rel="stylesheet" href="/assets/style.css">
+<style>${CSS}</style>
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 ${schema ? `<script type="application/ld+json">${JSON.stringify(schema)}</script>` : ''}
 </head>
@@ -98,7 +103,7 @@ ${body}
 <p>الأسعار استرشادية وقد تختلف من محل لآخر وحسب الكمية والمحافظة. ليست نصيحة مالية أو تجارية.</p>
 <p><a href="/sources.html">المصادر ومنهجية التحديث</a> · <a href="/">الرئيسية</a></p>
 </div></footer>
-<script src="/assets/app.js" defer></script>
+<script>${JS}</script>
 </body>
 </html>`;
 }

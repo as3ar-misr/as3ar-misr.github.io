@@ -14,7 +14,61 @@
 <meta property="og:url" content="https://hesham-osama.github.io/as3ar-misr/gold-18.html">
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#0e7c66">
-<link rel="stylesheet" href="assets/style.css">
+<style>/* أسعار مصر — تنسيق بسيط، موبايل أولًا، بدون خطوط خارجية */
+:root{
+  --bg:#f6f7f9; --card:#fff; --ink:#111a22; --ink2:#4a5a68; --ink3:#77868f;
+  --line:#e3e7ec; --green:#0e7c66; --green-bg:#e7f4f0; --amber:#8a5a00; --amber-bg:#fdf3e2;
+  --gold:#a5762a; --radius:14px;
+  --font:system-ui,-apple-system,"Segoe UI","SF Arabic","Noto Naskh Arabic",Tahoma,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.7}
+a{color:var(--green);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header.site{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:700;font-size:18px;color:var(--ink)}
+.brand span.dot{width:10px;height:10px;border-radius:50%;background:var(--green);display:inline-block}
+nav.top{display:flex;gap:14px;font-size:14px;overflow-x:auto;white-space:nowrap}
+nav.top a{color:var(--ink2)}
+h1{font-size:clamp(22px,5.4vw,30px);line-height:1.35;margin:22px 0 6px}
+h2{font-size:clamp(18px,4.4vw,22px);margin:28px 0 10px}
+h3{font-size:17px;margin:18px 0 8px}
+p{margin:0 0 12px;color:var(--ink2)}
+p.lead{font-size:17px;color:var(--ink2)}
+.stamp{font-size:13px;color:var(--ink3);margin:0 0 18px}
+.grid{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:620px){.grid.two{grid-template-columns:1fr 1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+.card h3{margin:0 0 10px;font-size:15px;font-weight:600;color:var(--ink2)}
+.card .big{font-size:clamp(28px,7.5vw,36px);font-weight:700;line-height:1.1;letter-spacing:-.5px}
+.card .big .cur{font-size:15px;font-weight:500;color:var(--ink3);margin-inline-start:6px}
+.card .sub{font-size:13.5px;color:var(--ink2);margin-top:6px}
+.card .src{font-size:12.5px;color:var(--ink3);margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}
+.card.gold{border-color:#e8dcc6}
+.card.gold h3{color:var(--gold)}
+.num{direction:ltr;unicode-bidi:isolate;font-variant-numeric:tabular-nums}
+.badge{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:600;padding:2px 8px;border-radius:999px;vertical-align:middle}
+.badge.live{background:var(--green-bg);color:var(--green)}
+.badge.stale{background:var(--amber-bg);color:var(--amber)}
+.badge i{width:6px;height:6px;border-radius:50%;background:currentColor;display:inline-block}
+table.prices{width:100%;border-collapse:collapse;font-size:14.5px;margin:8px 0 4px}
+table.prices th,table.prices td{padding:9px 6px;border-bottom:1px solid var(--line);text-align:start}
+table.prices th{font-size:12.5px;color:var(--ink3);font-weight:600}
+table.prices td.n{text-align:end;direction:ltr;font-variant-numeric:tabular-nums}
+.note{background:#fff;border:1px solid var(--line);border-inline-start:3px solid var(--green);border-radius:10px;padding:12px 14px;font-size:14px;color:var(--ink2);margin:16px 0}
+.note.warn{border-inline-start-color:var(--amber)}
+.links{display:grid;gap:10px;grid-template-columns:1fr 1fr;margin:10px 0 24px}
+@media(min-width:620px){.links{grid-template-columns:repeat(3,1fr)}}
+.links a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;font-size:14px;font-weight:600;color:var(--ink)}
+.links a small{display:block;font-weight:400;color:var(--ink3);font-size:12px;margin-top:3px}
+footer.site{margin-top:36px;padding:22px 0 34px;border-top:1px solid var(--line);font-size:13px;color:var(--ink3)}
+footer.site p{color:var(--ink3);font-size:13px}
+.faq dt{font-weight:600;margin-top:14px}
+.faq dd{margin:4px 0 0;color:var(--ink2);font-size:15px}
+</style>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebPage","name":"سعر جرام الذهب عيار 18 النهاردة الأحد 20 ديسمبر 2026.. 4,972 جنيه","headline":"سعر جرام الذهب عيار 18 النهاردة الأحد 20 ديسمبر 2026.. 4,972 جنيه","description":"سعر جرام الذهب عيار 18 النهاردة الأحد 20 ديسمبر 2026: 4,972 جنيه سعر بيع و4,929 جنيه سعر شراء، من آي صاغة (iSagha) مع وقت القراءة.","url":"https://hesham-osama.github.io/as3ar-misr/gold-18.html","inLanguage":"ar-EG","dateModified":"2026-12-20T02:07:52.116Z","isPartOf":{"@type":"WebSite","name":"أسعار مصر","url":"https://hesham-osama.github.io/as3ar-misr"},"publisher":{"@type":"Organization","name":"أسعار مصر","url":"https://hesham-osama.github.io/as3ar-misr"}},{"@context":"https://schema.org","@type":"Product","name":"جرام الذهب عيار 18 في مصر","url":"https://hesham-osama.github.io/as3ar-misr/gold-18.html","description":"جرام الذهب عيار 18 في مصر — السعر بالجنيه المصري كما نشره آي صاغة (iSagha)، مقروء في 2026-12-20T02:07:52.116Z.","additionalProperty":[{"@type":"PropertyValue","name":"العملة","value":"EGP"}],"offers":{"@type":"Offer","price":"4971.5","priceCurrency":"EGP","availability":"https://schema.org/InStock","priceValidUntil":"2026-12-20","seller":{"@type":"Organization","name":"آي صاغة (iSagha)","url":"https://market.isagha.com/prices"},"eligibleQuantity":{"@type":"QuantitativeValue","unitText":"جرام"}}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://hesham-osama.github.io/as3ar-misr/"},{"@type":"ListItem","position":2,"name":"الذهب عيار 18","item":"https://hesham-osama.github.io/as3ar-misr/gold-18.html"}]}]</script>
 </head>
@@ -53,6 +107,37 @@
 <p>الأسعار استرشادية وقد تختلف من محل لآخر وحسب الكمية والمحافظة. ليست نصيحة مالية أو تجارية.</p>
 <p><a href="sources.html">المصادر ومنهجية التحديث</a> · <a href="index.html">الرئيسية</a></p>
 </div></footer>
-<script src="assets/app.js" defer></script>
+<script>// Tiny enhancement: refresh the dollar and euro market numbers from the same
+// named source the page already credits (ExchangeRate-API, open access).
+// If the request fails nothing changes: the baked price and its read-time stay.
+(function () {
+  var fx = document.querySelectorAll('[data-fx]');
+  if (!fx.length || !window.fetch) return;
+  var fmt = new Intl.NumberFormat('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var seen = {};
+  fx.forEach(function (el) { seen[el.getAttribute('data-fx')] = true; });
+  Object.keys(seen).forEach(function (base) {
+    fetch('https://open.er-api.com/v6/latest/' + base, { cache: 'no-store' })
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        if (!j || j.result !== 'success' || !j.rates || !j.rates.EGP) return;
+        var v = j.rates.EGP;
+        document.querySelectorAll('[data-fx="' + base + '"]').forEach(function (el) {
+          el.textContent = fmt.format(v);
+        });
+        var t = document.querySelectorAll('[data-fx-time="' + base + '"]');
+        t.forEach(function (el) {
+          var d = new Date(j.time_last_update_unix * 1000);
+          el.textContent = d.toLocaleString('ar-EG-u-nu-latn', { timeZone: 'Africa/Cairo', dateStyle: 'short', timeStyle: 'short' });
+        });
+        document.querySelectorAll('[data-fx-badge="' + base + '"]').forEach(function (el) {
+          el.className = 'badge live';
+          el.innerHTML = '<i></i>مباشر الآن';
+        });
+      })
+      .catch(function () { /* keep the server-rendered value */ });
+  });
+})();
+</script>
 </body>
 </html>

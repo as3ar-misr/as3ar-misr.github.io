@@ -1,0 +1,64 @@
+name: تحديث الأسعار
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: prices
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Fetch prices
+        run: node scripts/fetch.mjs
+      - name: Build site
+        env:
+          SITE_URL: https://hesham-osama.github.io/as3ar-misr
+        run: node scripts/build.mjs
+      - name: Commit
+        run: |
+          git config user.name "as3ar-misr build"
+          git config user.email "as3ar-misr@users.noreply.github.com"
+          git add data/prices.json docs
+          git diff --quiet --cached || git commit -m "تحديث الأسعار $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git push
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+  surge:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Publish to surge
+        env:
+          SURGE_TOKEN: ${{ secrets.SURGE_TOKEN }}
+        run: npx --yes surge ./docs as3ar-misr.surge.sh
