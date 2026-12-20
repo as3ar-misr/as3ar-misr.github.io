@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://as3ar-misr.surge.sh/sitemap.xml
+Sitemap: https://as3ar-misr.github.io/sitemap.xml

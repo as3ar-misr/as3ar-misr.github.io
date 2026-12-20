@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import * as R from './render.mjs';
 import { card, priceTable, note, links, pageStamp, srcLine } from './components.mjs';
-import { certificatesPage, loansPage, ratesPage } from './finance.mjs';
+
 
 const ROOT = path.resolve(new URL('..', import.meta.url).pathname);
 const OUT = path.join(ROOT, 'docs');
@@ -57,13 +57,6 @@ ${links([
     { href: '/poultry.html', label: 'أسعار الدواجن والبيض اليوم', small: `الفراخ البيضاء ${chTxt} جنيه` },
     { href: '/sources.html', label: 'المصادر ومنهجية التحديث', small: 'مين المصدر وكل قد إيه بيتحدث' },
   ])}
-<h2>البنوك والتمويل</h2>
-${links([
-    { href: '/certificates.html', label: 'شهادات البنوك في مصر', small: 'أعلى عائد منشور 20.50%' },
-    { href: '/loans.html', label: 'أفضل قرض شخصي في مصر', small: 'فائدة تبدأ من 22%' },
-    { href: '/interest-rates.html', label: 'أسعار الفائدة في البنوك المصرية', small: 'كل منتج بسعره' },
-  ])}
-<p>أرقام البنوك منقولة من صفحات البنوك نفسها، والبنك اللي صفحته مش مقروءة مش بنحط له رقم. المعلومات دي مش نصيحة مالية.</p>
 <h2>إزاي بنجيب الأرقام</h2>
 <p>الأسعار تُقرأ من مواقع المصادر نفسها (آي صاغة للذهب، البورصة ومواقع بورصة الدواجن للفراخ والبيض، البنك المركزي المصري وExchangeRate-API للعملات) وتُبنى في الصفحة مع وقت القراءة. لو مصدر وقع أو رجّع رقم غير مفهوم، بنعرض آخر رقم صحيح معروف مع وقته ونكتب إنه غير مباشر، ومبنخترعش رقم.</p>
 ${note('الصفحة تُحدَّث آليًا كل 15 دقيقة من المصادر المذكورة. آخر بناء: ' + R.arStamp(NOW) + ' بتوقيت القاهرة.')}
@@ -257,9 +250,7 @@ fxPage({ slug: '/dollar.html', base: 'USD', key: 'usd', cbe: 'usd_cbe', name: '�
 fxPage({ slug: '/euro.html', base: 'EUR', key: 'eur', cbe: 'eur_cbe', name: 'اليورو', short: 'يورو', phrase: 'سعر اليورو النهاردة', nav: '' });
 goldPage('21'); goldPage('24'); goldPage('18');
 poultryPage(); sourcesPage();
-for (const fp of [certificatesPage(NOW, D), loansPage(NOW, D), ratesPage(NOW, D)]) {
-  allPages.push({ slug: fp.slug, html: fp.html, title: fp.title, href: fp.slug, priority: fp.priority });
-}
+
 
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });

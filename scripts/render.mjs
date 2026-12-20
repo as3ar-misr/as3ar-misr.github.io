@@ -64,7 +64,6 @@ const NAV = [
   ['/gold-21.html', 'الذهب 21'],
   ['/gold-24.html', 'الذهب 24'],
   ['/poultry.html', 'الدواجن والبيض'],
-  ['/certificates.html', 'البنوك'],
   ['/sources.html', 'المصادر'],
 ];
 
