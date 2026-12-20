@@ -144,7 +144,6 @@ async function parseEr(base) {
 const now = new Date().toISOString();
 const prev = loadPrev();
 const prices = prev.prices || {};
-let phones = prev.phones || null;
 const log = [];
 
 function put(key, entry, sourceName, sourceUrl) {
@@ -190,37 +189,45 @@ try {
 
 
 
-// ---- Samsung Egypt official store: smartphone list with JSON-LD offers ----
-function parseSamsungPhones(html) {
+// ---- Samsung Egypt official store: category pages with JSON-LD offers ----
+const CATS = [
+  { key: 'phones', url: 'https://www.samsung.com/eg/smartphones/all-smartphones/', heading: 'موبايلات سامسونج' },
+  { key: 'tvs', url: 'https://www.samsung.com/eg/tvs/all-tvs/', heading: 'تلفزيونات سامسونج' },
+  { key: 'washers', url: 'https://www.samsung.com/eg/washing-machines/all-washing-machines/', heading: 'غسالات سامسونج' },
+];
+function cleanName(n) {
+  return String(n).replace(/&lrm;|&rlm;|&#x200e;|&#x200f;/g, '').replace(/\s+/g, ' ').trim();
+}
+function parseJsonLdProducts(html) {
   const blocks = [...html.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map((m) => m[1]);
   const out = [];
   const walk = (o) => {
     if (Array.isArray(o)) return o.forEach(walk);
     if (o && typeof o === 'object') {
       if (o['@type'] === 'Product' && o.offers && o.offers.price) {
-        out.push({
-          name: String(o.name || '').trim(),
-          price: Number(o.offers.price),
-          currency: o.offers.priceCurrency || 'EGP',
-          url: o.url || o.offers.url || '',
-          availability: o.offers.availability || '',
-        });
+        const price = Number(o.offers.price);
+        if (price > 0) out.push({ name: cleanName(o.name), price, currency: o.offers.priceCurrency || 'EGP', url: o.url || o.offers.url || '' });
       }
       Object.values(o).forEach(walk);
     }
   };
-  for (const b of blocks) { try { walk(JSON.parse(b)); } catch { /* skip bad block */ } }
-  return out.filter((p) => p.name && p.price > 0);
+  for (const b of blocks) { try { walk(JSON.parse(b)); } catch { /* skip */ } }
+  const seen = new Set();
+  return out.filter((p) => p.name && p.url && !seen.has(p.url) && seen.add(p.url));
 }
-try {
-  const html = await get('https://www.samsung.com/eg/smartphones/all-smartphones/');
-  const items = parseSamsungPhones(html);
-  if (!items.length) throw new Error('samsung: no offers in JSON-LD');
-  phones = { read_at: now, live: true, source: { name: 'متجر سامسونج مصر', url: 'https://www.samsung.com/eg/smartphones/all-smartphones/' }, items };
-  console.log(`ok   phones = ${items.length} models (متجر سامسونج مصر)`);
-} catch (e) {
-  if (phones && phones.items && phones.items.length) { phones.live = false; phones.last_error = e.message; console.log(`FAIL phones: ${e.message} -> keeping last known from ${phones.read_at}`); }
-  else console.log(`FAIL phones: ${e.message} -> nothing to show`);
+let catalog = prev.catalog || {};
+for (const c of CATS) {
+  const prevCat = catalog[c.key];
+  try {
+    const html = await get(c.url);
+    const items = parseJsonLdProducts(html);
+    if (!items.length) throw new Error('no offers in JSON-LD');
+    catalog[c.key] = { heading: c.heading, read_at: now, live: true, source: { name: 'متجر سامسونج مصر', url: c.url }, items };
+    console.log(`ok   ${c.key} = ${items.length} models (متجر سامسونج مصر)`);
+  } catch (e) {
+    if (prevCat && prevCat.items && prevCat.items.length) { catalog[c.key] = { ...prevCat, live: false, last_error: e.message }; console.log(`FAIL ${c.key}: ${e.message} -> keeping last known from ${prevCat.read_at}`); }
+    else { catalog[c.key] = { heading: c.heading, read_at: now, live: false, source: { name: 'متجر سامسونج مصر', url: c.url }, items: [], last_error: e.message }; console.log(`FAIL ${c.key}: ${e.message} -> nothing to show`); }
+  }
 }
 
 // ---- Poultry & eggs (two named sources: farm gate + shop) ----
@@ -294,7 +301,7 @@ try {
 } catch (e) { for (const [key] of Object.values(mapEggs)) failPart(key, 'shop', e.message); }
 
 
-fs.writeFileSync(DATA, JSON.stringify({ generated_at: now, prices, markets, phones }, null, 2));
+fs.writeFileSync(DATA, JSON.stringify({ generated_at: now, prices, markets, catalog }, null, 2));
 console.log(log.join('\n'));
 console.log(mlog.join('\n'));
 console.log(`\nwrote ${DATA} at ${now}`);

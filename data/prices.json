@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T03:30:57.812Z",
+  "generated_at": "2026-12-20T03:32:44.911Z",
   "prices": {
     "gold24": {
       "sell": 6628.5,
@@ -11,7 +11,7 @@
         "name": "آي صاغة (iSagha)",
         "url": "https://market.isagha.com/prices"
       },
-      "read_at": "2026-12-20T03:30:57.812Z",
+      "read_at": "2026-12-20T03:32:44.911Z",
       "live": true
     },
     "gold21": {
@@ -24,7 +24,7 @@
         "name": "آي صاغة (iSagha)",
         "url": "https://market.isagha.com/prices"
       },
-      "read_at": "2026-12-20T03:30:57.812Z",
+      "read_at": "2026-12-20T03:32:44.911Z",
       "live": true
     },
     "gold18": {
@@ -37,7 +37,7 @@
         "name": "آي صاغة (iSagha)",
         "url": "https://market.isagha.com/prices"
       },
-      "read_at": "2026-12-20T03:30:57.812Z",
+      "read_at": "2026-12-20T03:32:44.911Z",
       "live": true
     },
     "usd_cbe": {
@@ -49,7 +49,7 @@
         "name": "البنك المركزي المصري",
         "url": "https://www.cbe.org.eg/en/economic-research/statistics/exchange-rates"
       },
-      "read_at": "2026-12-20T03:30:57.812Z",
+      "read_at": "2026-12-20T03:32:44.911Z",
       "live": true
     },
     "eur_cbe": {
@@ -61,7 +61,7 @@
         "name": "البنك المركزي المصري",
         "url": "https://www.cbe.org.eg/en/economic-research/statistics/exchange-rates"
       },
-      "read_at": "2026-12-20T03:30:57.812Z",
+      "read_at": "2026-12-20T03:32:44.911Z",
       "live": true
     },
     "usd": {
@@ -72,7 +72,7 @@
         "name": "ExchangeRate-API",
         "url": "https://www.exchangerate-api.com/"
       },
-      "read_at": "2026-12-20T03:30:57.812Z",
+      "read_at": "2026-12-20T03:32:44.911Z",
       "live": true
     },
     "eur": {
@@ -83,7 +83,7 @@
         "name": "ExchangeRate-API",
         "url": "https://www.exchangerate-api.com/"
       },
-      "read_at": "2026-12-20T03:30:57.812Z",
+      "read_at": "2026-12-20T03:32:44.911Z",
       "live": true
     }
   },
@@ -101,7 +101,7 @@
           "url": "https://dwajn.net/poultry"
         },
         "stamp": "الأحد 20 ديسمبر",
-        "read_at": "2026-12-20T03:30:57.812Z",
+        "read_at": "2026-12-20T03:32:44.911Z",
         "live": true
       },
       "shop": {
@@ -113,7 +113,7 @@
           "url": "https://www.meatmasr.com/poultry/"
         },
         "stamp": "الأحد 3:00 م",
-        "read_at": "2026-12-20T03:30:57.812Z",
+        "read_at": "2026-12-20T03:32:44.911Z",
         "live": true
       }
     },
@@ -130,7 +130,7 @@
           "url": "https://dwajn.net/poultry"
         },
         "stamp": "الأحد 20 ديسمبر",
-        "read_at": "2026-12-20T03:30:57.812Z",
+        "read_at": "2026-12-20T03:32:44.911Z",
         "live": true
       },
       "shop": {
@@ -142,7 +142,7 @@
           "url": "https://www.meatmasr.com/poultry/"
         },
         "stamp": "الأحد 3:00 م",
-        "read_at": "2026-12-20T03:30:57.812Z",
+        "read_at": "2026-12-20T03:32:44.911Z",
         "live": true
       }
     },
@@ -159,7 +159,7 @@
           "url": "https://dwajn.net/poultry"
         },
         "stamp": "الأحد 20 ديسمبر",
-        "read_at": "2026-12-20T03:30:57.812Z",
+        "read_at": "2026-12-20T03:32:44.911Z",
         "live": true
       },
       "shop": {
@@ -171,7 +171,7 @@
           "url": "https://www.meatmasr.com/poultry/"
         },
         "stamp": "الأحد 3:00 م",
-        "read_at": "2026-12-20T03:30:57.812Z",
+        "read_at": "2026-12-20T03:32:44.911Z",
         "live": true
       }
     },
@@ -188,7 +188,7 @@
           "url": "https://dwajn.net/poultry"
         },
         "stamp": "الأحد 20 ديسمبر",
-        "read_at": "2026-12-20T03:30:57.812Z",
+        "read_at": "2026-12-20T03:32:44.911Z",
         "live": true
       },
       "shop": {
@@ -200,7 +200,7 @@
           "url": "https://www.meatmasr.com/poultry/"
         },
         "stamp": "الأحد 3:00 م",
-        "read_at": "2026-12-20T03:30:57.812Z",
+        "read_at": "2026-12-20T03:32:44.911Z",
         "live": true
       }
     },
@@ -217,7 +217,7 @@
           "url": "https://dwajn.net/eggs"
         },
         "stamp": "الأحد 20 ديسمبر",
-        "read_at": "2026-12-20T03:30:57.812Z",
+        "read_at": "2026-12-20T03:32:44.911Z",
         "live": true
       },
       "shop": {
@@ -229,7 +229,7 @@
           "url": "https://www.meatmasr.com/eggs/"
         },
         "stamp": "الأحد 3:00 م",
-        "read_at": "2026-12-20T03:30:57.812Z",
+        "read_at": "2026-12-20T03:32:44.911Z",
         "live": true
       }
     },
@@ -246,7 +246,7 @@
           "url": "https://dwajn.net/eggs"
         },
         "stamp": "الأحد 20 ديسمبر",
-        "read_at": "2026-12-20T03:30:57.812Z",
+        "read_at": "2026-12-20T03:32:44.911Z",
         "live": true
       },
       "shop": {
@@ -258,145 +258,236 @@
           "url": "https://www.meatmasr.com/eggs/"
         },
         "stamp": "الأحد 3:00 م",
-        "read_at": "2026-12-20T03:30:57.812Z",
+        "read_at": "2026-12-20T03:32:44.911Z",
         "live": true
       }
     }
   },
-  "phones": {
-    "read_at": "2026-12-20T03:30:57.812Z",
-    "live": true,
-    "source": {
-      "name": "متجر سامسونج مصر",
-      "url": "https://www.samsung.com/eg/smartphones/all-smartphones/"
+  "catalog": {
+    "phones": {
+      "heading": "موبايلات سامسونج",
+      "read_at": "2026-12-20T03:32:44.911Z",
+      "live": true,
+      "source": {
+        "name": "متجر سامسونج مصر",
+        "url": "https://www.samsung.com/eg/smartphones/all-smartphones/"
+      },
+      "items": [
+        {
+          "name": "Galaxy Z Fold8",
+          "price": 128999,
+          "currency": "EGP",
+          "url": "https://www.samsung.com/eg/smartphones/galaxy-z-fold8buy/?modelCode=SM-F971BLVBEGY"
+        },
+        {
+          "name": "Galaxy Z Fold8 Ultra",
+          "price": 144999,
+          "currency": "EGP",
+          "url": "https://www.samsung.com/eg/smartphones/galaxy-z-fold8-ultrabuy/?modelCode=SM-F976BZKBEGY"
+        },
+        {
+          "name": "Galaxy A18",
+          "price": 14240,
+          "currency": "EGP",
+          "url": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a18-light-blue-128gb-sm-a185glbkegy/"
+        },
+        {
+          "name": "Galaxy A07s",
+          "price": 9270,
+          "currency": "EGP",
+          "url": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a07s-light-violet-64gb-sm-a077flvdegy/"
+        },
+        {
+          "name": "Galaxy A08",
+          "price": 14760,
+          "currency": "EGP",
+          "url": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a08-dark-blue-128gb-sm-a085fdbhegy/"
+        },
+        {
+          "name": "Galaxy S26 FE",
+          "price": 45950,
+          "currency": "EGP",
+          "url": "https://www.samsung.com/eg/smartphones/galaxy-s/galaxy-s26-fe-pistachio-256gb-sm-s741blggegy/"
+        },
+        {
+          "name": "Galaxy A27 5G",
+          "price": 26800,
+          "currency": "EGP",
+          "url": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a27-5g-black-256gb-sm-a276bzkjmea/"
+        },
+        {
+          "name": "Galaxy A37 5G",
+          "price": 35815,
+          "currency": "EGP",
+          "url": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a37-5g-awesome-white-256gb-sm-a376bzwwmea/"
+        },
+        {
+          "name": "Galaxy A57 5G",
+          "price": 48360,
+          "currency": "EGP",
+          "url": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a57-5g-awesome-icyblue-512gb-sm-a576blbwmea/"
+        },
+        {
+          "name": "Galaxy S26",
+          "price": 57700,
+          "currency": "EGP",
+          "url": "https://www.samsung.com/eg/smartphones/galaxy-s26/buy/?modelCode=SM-S942BZWOMEA"
+        },
+        {
+          "name": "Galaxy S26+‎",
+          "price": 67800,
+          "currency": "EGP",
+          "url": "https://www.samsung.com/eg/smartphones/galaxy-s26/buy/?modelCode=SM-S947BZVIMEA"
+        },
+        {
+          "name": "Galaxy S26 Ultra",
+          "price": 79300,
+          "currency": "EGP",
+          "url": "https://www.samsung.com/eg/smartphones/galaxy-s26-ultra/buy/?modelCode=SM-S948BZVIMEA"
+        },
+        {
+          "name": "Galaxy A17 5G",
+          "price": 23850,
+          "currency": "EGP",
+          "url": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a17-5g-gray-256gb-sm-a176bzagmea/"
+        },
+        {
+          "name": "Galaxy S25 FE",
+          "price": 48400,
+          "currency": "EGP",
+          "url": "https://www.samsung.com/eg/smartphones/galaxy-s/galaxy-s25-fe-white-512gb-sm-s731bzwwmea/"
+        },
+        {
+          "name": "Galaxy A17",
+          "price": 18350,
+          "currency": "EGP",
+          "url": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a17-light-blue-256gb-sm-a175flbomea/"
+        },
+        {
+          "name": "Galaxy A07",
+          "price": 11700,
+          "currency": "EGP",
+          "url": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a07-light-violet-128gb-sm-a075flvhegy/"
+        },
+        {
+          "name": "Galaxy A26 5G",
+          "price": 20140,
+          "currency": "EGP",
+          "url": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a26-5g-white-256gb-sm-a266bzwjmea/"
+        },
+        {
+          "name": "Galaxy S25 Ultra",
+          "price": 85225,
+          "currency": "EGP",
+          "url": "https://www.samsung.com/eg/smartphones/galaxy-s25-ultra/buy/?modelCode=SM-S938BZBPMEA"
+        }
+      ]
     },
-    "items": [
-      {
-        "name": "Galaxy Z Fold8",
-        "price": 128999,
-        "currency": "EGP",
-        "url": "https://www.samsung.com/eg/smartphones/galaxy-z-fold8buy/?modelCode=SM-F971BLVBEGY",
-        "availability": "https://schema.org/InStock"
+    "tvs": {
+      "heading": "تلفزيونات سامسونج",
+      "read_at": "2026-12-20T03:32:44.911Z",
+      "live": true,
+      "source": {
+        "name": "متجر سامسونج مصر",
+        "url": "https://www.samsung.com/eg/tvs/all-tvs/"
       },
-      {
-        "name": "Galaxy Z Fold8 Ultra",
-        "price": 144999,
-        "currency": "EGP",
-        "url": "https://www.samsung.com/eg/smartphones/galaxy-z-fold8-ultrabuy/?modelCode=SM-F976BZKBEGY",
-        "availability": "https://schema.org/InStock"
+      "items": [
+        {
+          "name": "43\" Mini LED M60H Full HD Smart TV (2026)",
+          "price": 21599,
+          "currency": "EGP",
+          "url": "https://www.samsung.com/eg/tvs/mini-led-tv/m60h-43-inch-full-hd-smart-tv-ua43m60hauxeg/"
+        },
+        {
+          "name": "98\" Crystal UHD U9000H 4K Samsung Vision AI Smart TV (2026)",
+          "price": 177999,
+          "currency": "EGP",
+          "url": "https://www.samsung.com/eg/tvs/uhd-4k-tv/u9000h-98-inch-crystal-uhd-4k-smart-tv-ua98u9000huxeg/"
+        },
+        {
+          "name": "‎55\"‎ Neo QLED QN70H 4K Samsung Vision AI Smart TV (2026)",
+          "price": 53998.92,
+          "currency": "EGP",
+          "url": "https://www.samsung.com/eg/tvs/qled-tv/qn70h-55-inch-neo-qled-4k-mini-led-smart-tv-qa55qn70hauxeg/"
+        },
+        {
+          "name": "‎85\"‎ Micro RGB R85H 4K Samsung Vision AI Smart TV (2026)",
+          "price": 289999,
+          "currency": "EGP",
+          "url": "https://www.samsung.com/eg/tvs/micro-rgb/r85h-85-inch-4k-smart-tv-mra85r85hauxeg/"
+        },
+        {
+          "name": "‎65\"‎ Micro RGB R95H 4K Samsung Vision AI Smart TV (2026)",
+          "price": 215999,
+          "currency": "EGP",
+          "url": "https://www.samsung.com/eg/tvs/micro-rgb/r95h-65-inch-4k-smart-tv-mra65r95hauxeg/"
+        },
+        {
+          "name": "‎75\"‎ Neo QLED QN80H 4K Samsung Vision AI Smart TV (2026)",
+          "price": 145999,
+          "currency": "EGP",
+          "url": "https://www.samsung.com/eg/tvs/qled-tv/qn80h-75-inch-neo-qled-4k-mini-led-smart-tv-qa75qn80hauxeg/"
+        },
+        {
+          "name": "‎55\"‎ OLED S85H 4k Samsung Vision AI Smart TV (2026)",
+          "price": 91999,
+          "currency": "EGP",
+          "url": "https://www.samsung.com/eg/tvs/oled-tv/s85h-55-inch-4k-smart-tv-qa55s85haexeg/"
+        },
+        {
+          "name": "‎77\"‎ OLED S90H 4K Samsung Vision AI Smart TV (2026)",
+          "price": 215998.92,
+          "currency": "EGP",
+          "url": "https://www.samsung.com/eg/tvs/oled-tv/s90h-77-inch-4k-smart-tv-qa77s90hauxeg/"
+        },
+        {
+          "name": "‎85\" Crystal UHD U8000H 4K Samsung Vision AI Smart TV (2026)",
+          "price": 74999,
+          "currency": "EGP",
+          "url": "https://www.samsung.com/eg/tvs/uhd-4k-tv/u8000h-85-inch-crystal-uhd-4k-smart-tv-ua85u8000huxeg/"
+        },
+        {
+          "name": "‎‎‎85\"‎‎‎ Mini LED M70H 4K Samsung Vision AI Smart TV (2026)",
+          "price": 102999,
+          "currency": "EGP",
+          "url": "https://www.samsung.com/eg/tvs/mini-led-tv/m70h-85-inch-4k-smart-tv-ua85m70hauxeg/"
+        },
+        {
+          "name": "‎77\"‎‎ OLED S85F 4K Samsung Vision AI Smart TV (2025)",
+          "price": 159999,
+          "currency": "EGP",
+          "url": "https://www.samsung.com/eg/tvs/oled-tv/s85f-77-inch-oled-4k-smart-tv-qa77s85faexeg/"
+        }
+      ]
+    },
+    "washers": {
+      "heading": "غسالات سامسونج",
+      "read_at": "2026-12-20T03:32:44.911Z",
+      "live": true,
+      "source": {
+        "name": "متجر سامسونج مصر",
+        "url": "https://www.samsung.com/eg/washing-machines/all-washing-machines/"
       },
-      {
-        "name": "Galaxy A18",
-        "price": 14240,
-        "currency": "EGP",
-        "url": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a18-light-blue-128gb-sm-a185glbkegy/",
-        "availability": "https://schema.org/InStock"
-      },
-      {
-        "name": "Galaxy A07s",
-        "price": 9270,
-        "currency": "EGP",
-        "url": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a07s-light-violet-64gb-sm-a077flvdegy/",
-        "availability": "https://schema.org/InStock"
-      },
-      {
-        "name": "Galaxy A08",
-        "price": 14760,
-        "currency": "EGP",
-        "url": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a08-dark-blue-128gb-sm-a085fdbhegy/",
-        "availability": "https://schema.org/InStock"
-      },
-      {
-        "name": "Galaxy S26 FE",
-        "price": 45950,
-        "currency": "EGP",
-        "url": "https://www.samsung.com/eg/smartphones/galaxy-s/galaxy-s26-fe-pistachio-256gb-sm-s741blggegy/",
-        "availability": "https://schema.org/InStock"
-      },
-      {
-        "name": "Galaxy A27 5G",
-        "price": 26800,
-        "currency": "EGP",
-        "url": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a27-5g-black-256gb-sm-a276bzkjmea/",
-        "availability": "https://schema.org/InStock"
-      },
-      {
-        "name": "Galaxy A37 5G",
-        "price": 35815,
-        "currency": "EGP",
-        "url": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a37-5g-awesome-white-256gb-sm-a376bzwwmea/",
-        "availability": "https://schema.org/InStock"
-      },
-      {
-        "name": "Galaxy A57 5G",
-        "price": 48360,
-        "currency": "EGP",
-        "url": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a57-5g-awesome-icyblue-512gb-sm-a576blbwmea/",
-        "availability": "https://schema.org/InStock"
-      },
-      {
-        "name": "Galaxy S26",
-        "price": 57700,
-        "currency": "EGP",
-        "url": "https://www.samsung.com/eg/smartphones/galaxy-s26/buy/?modelCode=SM-S942BZWOMEA",
-        "availability": "https://schema.org/InStock"
-      },
-      {
-        "name": "Galaxy S26+‎",
-        "price": 67800,
-        "currency": "EGP",
-        "url": "https://www.samsung.com/eg/smartphones/galaxy-s26/buy/?modelCode=SM-S947BZVIMEA",
-        "availability": "https://schema.org/InStock"
-      },
-      {
-        "name": "Galaxy S26 Ultra",
-        "price": 79300,
-        "currency": "EGP",
-        "url": "https://www.samsung.com/eg/smartphones/galaxy-s26-ultra/buy/?modelCode=SM-S948BZVIMEA",
-        "availability": "https://schema.org/InStock"
-      },
-      {
-        "name": "Galaxy A17 5G",
-        "price": 23850,
-        "currency": "EGP",
-        "url": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a17-5g-gray-256gb-sm-a176bzagmea/",
-        "availability": "https://schema.org/InStock"
-      },
-      {
-        "name": "Galaxy S25 FE",
-        "price": 48400,
-        "currency": "EGP",
-        "url": "https://www.samsung.com/eg/smartphones/galaxy-s/galaxy-s25-fe-white-512gb-sm-s731bzwwmea/",
-        "availability": "https://schema.org/InStock"
-      },
-      {
-        "name": "Galaxy A17",
-        "price": 18350,
-        "currency": "EGP",
-        "url": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a17-light-blue-256gb-sm-a175flbomea/",
-        "availability": "https://schema.org/InStock"
-      },
-      {
-        "name": "Galaxy A07",
-        "price": 11700,
-        "currency": "EGP",
-        "url": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a07-light-violet-128gb-sm-a075flvhegy/",
-        "availability": "https://schema.org/InStock"
-      },
-      {
-        "name": "Galaxy A26 5G",
-        "price": 20140,
-        "currency": "EGP",
-        "url": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a26-5g-white-256gb-sm-a266bzwjmea/",
-        "availability": "https://schema.org/InStock"
-      },
-      {
-        "name": "Galaxy S25 Ultra",
-        "price": 85225,
-        "currency": "EGP",
-        "url": "https://www.samsung.com/eg/smartphones/galaxy-s25-ultra/buy/?modelCode=SM-S938BZBPMEA",
-        "availability": "https://schema.org/InStock"
-      }
-    ]
+      "items": [
+        {
+          "name": "Bespoke AI Laundry Combo AI Home 25kg + 15kg",
+          "price": 110999,
+          "currency": "EGP",
+          "url": "https://www.samsung.com/eg/washers-and-dryers/washer-dryer-combo/wd8000dk-combo-all-in-one-combo-super-speed-25kg-gray-wd25db8995bzas/"
+        },
+        {
+          "name": "Front-load Washer Bubble Soak 8kg",
+          "price": 24499,
+          "currency": "EGP",
+          "url": "https://www.samsung.com/eg/washers-and-dryers/washing-machines/ww5000t-front-loading-eco-bubble-hygiene-steam-dit-8kg-gray-ww80t4040cx1as/"
+        },
+        {
+          "name": "Top-load Washer Magic Filter 11kg",
+          "price": 14499,
+          "currency": "EGP",
+          "url": "https://www.samsung.com/eg/washers-and-dryers/washing-machines/wa5000dm-top-loading-simple-sleek-design-rear-control-soft-closing-door-11kg-gray-wa11dg5410bdas/"
+        }
+      ]
+    }
   }
 }
