@@ -53,3 +53,6 @@ footer.site{margin-top:36px;padding:22px 0 34px;border-top:1px solid var(--line)
 footer.site p{color:var(--ink3);font-size:13px}
 .faq dt{font-weight:600;margin-top:14px}
 .faq dd{margin:4px 0 0;color:var(--ink2);font-size:15px}
+
+ul.miss{margin:8px 0 0;padding-inline-start:18px;font-size:14px;color:var(--ink2)}
+ul.miss li{margin-bottom:6px}
