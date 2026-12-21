@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T01:05:09.717Z",
+  "generated_at": "2026-12-21T02:18:33.346Z",
   "prices": {
     "gold24": {
       "sell": 6628.5,
@@ -11,7 +11,7 @@
         "name": "آي صاغة (iSagha)",
         "url": "https://market.isagha.com/prices"
       },
-      "read_at": "2026-12-21T01:05:09.717Z",
+      "read_at": "2026-12-21T02:18:33.346Z",
       "live": true
     },
     "gold21": {
@@ -24,7 +24,7 @@
         "name": "آي صاغة (iSagha)",
         "url": "https://market.isagha.com/prices"
       },
-      "read_at": "2026-12-21T01:05:09.717Z",
+      "read_at": "2026-12-21T02:18:33.346Z",
       "live": true
     },
     "gold18": {
@@ -37,7 +37,7 @@
         "name": "آي صاغة (iSagha)",
         "url": "https://market.isagha.com/prices"
       },
-      "read_at": "2026-12-21T01:05:09.717Z",
+      "read_at": "2026-12-21T02:18:33.346Z",
       "live": true
     },
     "usd_cbe": {
@@ -49,7 +49,7 @@
         "name": "البنك المركزي المصري",
         "url": "https://www.cbe.org.eg/en/economic-research/statistics/exchange-rates"
       },
-      "read_at": "2026-12-21T01:05:09.717Z",
+      "read_at": "2026-12-21T02:18:33.346Z",
       "live": true
     },
     "eur_cbe": {
@@ -61,7 +61,7 @@
         "name": "البنك المركزي المصري",
         "url": "https://www.cbe.org.eg/en/economic-research/statistics/exchange-rates"
       },
-      "read_at": "2026-12-21T01:05:09.717Z",
+      "read_at": "2026-12-21T02:18:33.346Z",
       "live": true
     },
     "usd": {
@@ -72,7 +72,7 @@
         "name": "ExchangeRate-API",
         "url": "https://www.exchangerate-api.com/"
       },
-      "read_at": "2026-12-21T01:05:09.717Z",
+      "read_at": "2026-12-21T02:18:33.346Z",
       "live": true
     },
     "eur": {
@@ -83,7 +83,7 @@
         "name": "ExchangeRate-API",
         "url": "https://www.exchangerate-api.com/"
       },
-      "read_at": "2026-12-21T01:05:09.717Z",
+      "read_at": "2026-12-21T02:18:33.346Z",
       "live": true
     }
   },
@@ -100,8 +100,8 @@
           "name": "بورصة الدواجن (dwajn.net)",
           "url": "https://dwajn.net/poultry"
         },
-        "stamp": "الأحد 20 ديسمبر",
-        "read_at": "2026-12-21T01:05:09.717Z",
+        "stamp": "الإثنين 21 ديسمبر",
+        "read_at": "2026-12-21T02:18:33.346Z",
         "live": true
       },
       "shop": {
@@ -113,7 +113,7 @@
           "url": "https://www.meatmasr.com/poultry/"
         },
         "stamp": null,
-        "read_at": "2026-12-21T01:05:09.717Z",
+        "read_at": "2026-12-21T02:18:33.346Z",
         "live": true
       }
     },
@@ -129,8 +129,8 @@
           "name": "بورصة الدواجن (dwajn.net)",
           "url": "https://dwajn.net/poultry"
         },
-        "stamp": "الأحد 20 ديسمبر",
-        "read_at": "2026-12-21T01:05:09.717Z",
+        "stamp": "الإثنين 21 ديسمبر",
+        "read_at": "2026-12-21T02:18:33.346Z",
         "live": true
       },
       "shop": {
@@ -142,7 +142,7 @@
           "url": "https://www.meatmasr.com/poultry/"
         },
         "stamp": null,
-        "read_at": "2026-12-21T01:05:09.717Z",
+        "read_at": "2026-12-21T02:18:33.346Z",
         "live": true
       }
     },
@@ -158,8 +158,8 @@
           "name": "بورصة الدواجن (dwajn.net)",
           "url": "https://dwajn.net/poultry"
         },
-        "stamp": "الأحد 20 ديسمبر",
-        "read_at": "2026-12-21T01:05:09.717Z",
+        "stamp": "الإثنين 21 ديسمبر",
+        "read_at": "2026-12-21T02:18:33.346Z",
         "live": true
       },
       "shop": {
@@ -171,7 +171,7 @@
           "url": "https://www.meatmasr.com/poultry/"
         },
         "stamp": null,
-        "read_at": "2026-12-21T01:05:09.717Z",
+        "read_at": "2026-12-21T02:18:33.346Z",
         "live": true
       }
     },
@@ -187,8 +187,8 @@
           "name": "بورصة الدواجن (dwajn.net)",
           "url": "https://dwajn.net/poultry"
         },
-        "stamp": "الأحد 20 ديسمبر",
-        "read_at": "2026-12-21T01:05:09.717Z",
+        "stamp": "الإثنين 21 ديسمبر",
+        "read_at": "2026-12-21T02:18:33.346Z",
         "live": true
       },
       "shop": {
@@ -200,7 +200,7 @@
           "url": "https://www.meatmasr.com/poultry/"
         },
         "stamp": null,
-        "read_at": "2026-12-21T01:05:09.717Z",
+        "read_at": "2026-12-21T02:18:33.346Z",
         "live": true
       }
     },
@@ -216,8 +216,8 @@
           "name": "بورصة الدواجن (dwajn.net)",
           "url": "https://dwajn.net/eggs"
         },
-        "stamp": "الأحد 20 ديسمبر",
-        "read_at": "2026-12-21T01:05:09.717Z",
+        "stamp": "الإثنين 21 ديسمبر",
+        "read_at": "2026-12-21T02:18:33.346Z",
         "live": true
       },
       "shop": {
@@ -229,7 +229,7 @@
           "url": "https://www.meatmasr.com/eggs/"
         },
         "stamp": null,
-        "read_at": "2026-12-21T01:05:09.717Z",
+        "read_at": "2026-12-21T02:18:33.346Z",
         "live": true
       }
     },
@@ -245,8 +245,8 @@
           "name": "بورصة الدواجن (dwajn.net)",
           "url": "https://dwajn.net/eggs"
         },
-        "stamp": "الأحد 20 ديسمبر",
-        "read_at": "2026-12-21T01:05:09.717Z",
+        "stamp": "الإثنين 21 ديسمبر",
+        "read_at": "2026-12-21T02:18:33.346Z",
         "live": true
       },
       "shop": {
@@ -258,7 +258,7 @@
           "url": "https://www.meatmasr.com/eggs/"
         },
         "stamp": null,
-        "read_at": "2026-12-21T01:05:09.717Z",
+        "read_at": "2026-12-21T02:18:33.346Z",
         "live": true
       }
     }
@@ -266,7 +266,7 @@
   "catalog": {
     "phones": {
       "heading": "موبايلات سامسونج",
-      "read_at": "2026-12-21T01:05:09.717Z",
+      "read_at": "2026-12-21T02:18:33.346Z",
       "live": true,
       "source": {
         "name": "متجر سامسونج مصر",
@@ -385,7 +385,7 @@
     },
     "tvs": {
       "heading": "تلفزيونات سامسونج",
-      "read_at": "2026-12-21T01:05:09.717Z",
+      "read_at": "2026-12-21T02:18:33.346Z",
       "live": true,
       "source": {
         "name": "متجر سامسونج مصر",
@@ -462,7 +462,7 @@
     },
     "washers": {
       "heading": "غسالات سامسونج",
-      "read_at": "2026-12-21T01:05:09.717Z",
+      "read_at": "2026-12-21T02:18:33.346Z",
       "live": true,
       "source": {
         "name": "متجر سامسونج مصر",
