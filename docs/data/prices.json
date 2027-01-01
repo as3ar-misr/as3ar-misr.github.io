@@ -1,6 +1,6 @@
 {
   "site": "https://as3ar-misr.github.io",
-  "generated_at": "2027-01-01T09:58:04.921Z",
+  "generated_at": "2027-01-01T10:45:58.068Z",
   "prices": {
     "gold24": {
       "sell": 6400,
@@ -12,7 +12,7 @@
         "name": "آي صاغة (iSagha)",
         "url": "https://market.isagha.com/prices"
       },
-      "read_at": "2027-01-01T09:58:04.921Z",
+      "read_at": "2027-01-01T10:45:58.068Z",
       "live": true
     },
     "gold21": {
@@ -25,7 +25,7 @@
         "name": "آي صاغة (iSagha)",
         "url": "https://market.isagha.com/prices"
       },
-      "read_at": "2027-01-01T09:58:04.921Z",
+      "read_at": "2027-01-01T10:45:58.068Z",
       "live": true
     },
     "gold18": {
@@ -38,7 +38,7 @@
         "name": "آي صاغة (iSagha)",
         "url": "https://market.isagha.com/prices"
       },
-      "read_at": "2027-01-01T09:58:04.921Z",
+      "read_at": "2027-01-01T10:45:58.068Z",
       "live": true
     },
     "usd_cbe": {
@@ -50,7 +50,7 @@
         "name": "البنك المركزي المصري",
         "url": "https://www.cbe.org.eg/en/economic-research/statistics/exchange-rates"
       },
-      "read_at": "2027-01-01T09:58:04.921Z",
+      "read_at": "2027-01-01T10:45:58.068Z",
       "live": true
     },
     "eur_cbe": {
@@ -62,7 +62,7 @@
         "name": "البنك المركزي المصري",
         "url": "https://www.cbe.org.eg/en/economic-research/statistics/exchange-rates"
       },
-      "read_at": "2027-01-01T09:58:04.921Z",
+      "read_at": "2027-01-01T10:45:58.068Z",
       "live": true
     },
     "usd": {
@@ -73,7 +73,7 @@
         "name": "ExchangeRate-API",
         "url": "https://www.exchangerate-api.com/"
       },
-      "read_at": "2027-01-01T09:58:04.921Z",
+      "read_at": "2027-01-01T10:45:58.068Z",
       "live": true
     },
     "eur": {
@@ -84,7 +84,7 @@
         "name": "ExchangeRate-API",
         "url": "https://www.exchangerate-api.com/"
       },
-      "read_at": "2027-01-01T09:58:04.921Z",
+      "read_at": "2027-01-01T10:45:58.068Z",
       "live": true
     }
   },
@@ -102,7 +102,7 @@
           "url": "https://dwajn.net/poultry"
         },
         "stamp": "الجمعة 1 يناير",
-        "read_at": "2027-01-01T09:58:04.921Z",
+        "read_at": "2027-01-01T10:45:58.068Z",
         "live": true
       },
       "shop": {
@@ -113,8 +113,8 @@
           "name": "بورصة لحوم مصر (meatmasr.com)",
           "url": "https://www.meatmasr.com/poultry/"
         },
-        "stamp": "الجمعة 9:00 م",
-        "read_at": "2027-01-01T09:58:04.921Z",
+        "stamp": "الجمعة 12:00 م",
+        "read_at": "2027-01-01T10:45:58.068Z",
         "live": true
       }
     },
@@ -131,7 +131,7 @@
           "url": "https://dwajn.net/poultry"
         },
         "stamp": "الجمعة 1 يناير",
-        "read_at": "2027-01-01T09:58:04.921Z",
+        "read_at": "2027-01-01T10:45:58.068Z",
         "live": true
       },
       "shop": {
@@ -142,8 +142,8 @@
           "name": "بورصة لحوم مصر (meatmasr.com)",
           "url": "https://www.meatmasr.com/poultry/"
         },
-        "stamp": "الجمعة 9:00 م",
-        "read_at": "2027-01-01T09:58:04.921Z",
+        "stamp": "الجمعة 12:00 م",
+        "read_at": "2027-01-01T10:45:58.068Z",
         "live": true
       }
     },
@@ -160,7 +160,7 @@
           "url": "https://dwajn.net/poultry"
         },
         "stamp": "الجمعة 1 يناير",
-        "read_at": "2027-01-01T09:58:04.921Z",
+        "read_at": "2027-01-01T10:45:58.068Z",
         "live": true
       },
       "shop": {
@@ -171,8 +171,8 @@
           "name": "بورصة لحوم مصر (meatmasr.com)",
           "url": "https://www.meatmasr.com/poultry/"
         },
-        "stamp": "الجمعة 9:00 م",
-        "read_at": "2027-01-01T09:58:04.921Z",
+        "stamp": "الجمعة 12:00 م",
+        "read_at": "2027-01-01T10:45:58.068Z",
         "live": true
       }
     },
@@ -189,7 +189,7 @@
           "url": "https://dwajn.net/poultry"
         },
         "stamp": "الجمعة 1 يناير",
-        "read_at": "2027-01-01T09:58:04.921Z",
+        "read_at": "2027-01-01T10:45:58.068Z",
         "live": true
       },
       "shop": {
@@ -200,8 +200,8 @@
           "name": "بورصة لحوم مصر (meatmasr.com)",
           "url": "https://www.meatmasr.com/poultry/"
         },
-        "stamp": "الجمعة 9:00 م",
-        "read_at": "2027-01-01T09:58:04.921Z",
+        "stamp": "الجمعة 12:00 م",
+        "read_at": "2027-01-01T10:45:58.068Z",
         "live": true
       }
     },
@@ -218,7 +218,7 @@
           "url": "https://dwajn.net/eggs"
         },
         "stamp": "الجمعة 1 يناير",
-        "read_at": "2027-01-01T09:58:04.921Z",
+        "read_at": "2027-01-01T10:45:58.068Z",
         "live": true
       },
       "shop": {
@@ -229,8 +229,8 @@
           "name": "بورصة لحوم مصر (meatmasr.com)",
           "url": "https://www.meatmasr.com/eggs/"
         },
-        "stamp": "الجمعة 9:00 م",
-        "read_at": "2027-01-01T09:58:04.921Z",
+        "stamp": "الجمعة 12:00 م",
+        "read_at": "2027-01-01T10:45:58.068Z",
         "live": true
       }
     },
@@ -247,7 +247,7 @@
           "url": "https://dwajn.net/eggs"
         },
         "stamp": "الجمعة 1 يناير",
-        "read_at": "2027-01-01T09:58:04.921Z",
+        "read_at": "2027-01-01T10:45:58.068Z",
         "live": true
       },
       "shop": {
@@ -258,8 +258,8 @@
           "name": "بورصة لحوم مصر (meatmasr.com)",
           "url": "https://www.meatmasr.com/eggs/"
         },
-        "stamp": "الجمعة 9:00 م",
-        "read_at": "2027-01-01T09:58:04.921Z",
+        "stamp": "الجمعة 12:00 م",
+        "read_at": "2027-01-01T10:45:58.068Z",
         "live": true
       }
     }
@@ -267,7 +267,7 @@
   "catalog": {
     "phones": {
       "heading": "موبايلات سامسونج",
-      "read_at": "2027-01-01T09:58:04.921Z",
+      "read_at": "2027-01-01T10:45:58.068Z",
       "live": true,
       "source": {
         "name": "متجر سامسونج مصر",
@@ -368,7 +368,7 @@
     },
     "tvs": {
       "heading": "تلفزيونات سامسونج",
-      "read_at": "2027-01-01T09:58:04.921Z",
+      "read_at": "2027-01-01T10:45:58.068Z",
       "live": true,
       "source": {
         "name": "متجر سامسونج مصر",
@@ -380,12 +380,6 @@
           "price": 21599,
           "currency": "EGP",
           "url": "https://www.samsung.com/eg/tvs/mini-led-tv/m60h-43-inch-full-hd-smart-tv-ua43m60hauxeg/"
-        },
-        {
-          "name": "98\" Crystal UHD U9000H 4K Samsung Vision AI Smart TV (2026)",
-          "price": 177999,
-          "currency": "EGP",
-          "url": "https://www.samsung.com/eg/tvs/uhd-4k-tv/u9000h-98-inch-crystal-uhd-4k-smart-tv-ua98u9000huxeg/"
         },
         {
           "name": "‎55\"‎ Neo QLED QN70H 4K Samsung Vision AI Smart TV (2026)",
@@ -400,34 +394,10 @@
           "url": "https://www.samsung.com/eg/tvs/micro-rgb/r85h-85-inch-4k-smart-tv-mra85r85hauxeg/"
         },
         {
-          "name": "‎65\"‎ Micro RGB R95H 4K Samsung Vision AI Smart TV (2026)",
-          "price": 215999,
+          "name": "‎77\"‎ OLED S85H 4K Samsung Vision AI Smart TV (2026)",
+          "price": 183499,
           "currency": "EGP",
-          "url": "https://www.samsung.com/eg/tvs/micro-rgb/r95h-65-inch-4k-smart-tv-mra65r95hauxeg/"
-        },
-        {
-          "name": "‎75\"‎ Neo QLED QN80H 4K Samsung Vision AI Smart TV (2026)",
-          "price": 145999,
-          "currency": "EGP",
-          "url": "https://www.samsung.com/eg/tvs/qled-tv/qn80h-75-inch-neo-qled-4k-mini-led-smart-tv-qa75qn80hauxeg/"
-        },
-        {
-          "name": "‎55\"‎ OLED S85H 4k Samsung Vision AI Smart TV (2026)",
-          "price": 91999,
-          "currency": "EGP",
-          "url": "https://www.samsung.com/eg/tvs/oled-tv/s85h-55-inch-4k-smart-tv-qa55s85haexeg/"
-        },
-        {
-          "name": "‎77\"‎ OLED S90H 4K Samsung Vision AI Smart TV (2026)",
-          "price": 215998.92,
-          "currency": "EGP",
-          "url": "https://www.samsung.com/eg/tvs/oled-tv/s90h-77-inch-4k-smart-tv-qa77s90hauxeg/"
-        },
-        {
-          "name": "‎‎100\"‎‎ Neo QLED QN80H 4K Samsung Vision AI Smart TV (2026)",
-          "price": 431998.92,
-          "currency": "EGP",
-          "url": "https://www.samsung.com/eg/tvs/qled-tv/100qn80h-100-inch-neo-qled-4k-mini-led-smart-tv-qa100qn80huxeg/"
+          "url": "https://www.samsung.com/eg/tvs/oled-tv/s85h-77-inch-4k-smart-tv-qa77s85haexeg/"
         },
         {
           "name": "‎75\" Crystal UHD U8000H 4K Samsung Vision AI Smart TV (2026)",
@@ -436,22 +406,16 @@
           "url": "https://www.samsung.com/eg/tvs/uhd-4k-tv/u8000h-75-inch-crystal-uhd-4k-smart-tv-ua75u8000huxeg/"
         },
         {
-          "name": "‎‎‎85\"‎‎‎ Mini LED M70H 4K Samsung Vision AI Smart TV (2026)",
-          "price": 102999,
+          "name": "‎55\"‎ Mini LED M70H 4K Samsung Vision AI Smart TV (2026)",
+          "price": 33499,
           "currency": "EGP",
-          "url": "https://www.samsung.com/eg/tvs/mini-led-tv/m70h-85-inch-4k-smart-tv-ua85m70hauxeg/"
-        },
-        {
-          "name": "‎77\"‎‎ OLED S85F 4K Samsung Vision AI Smart TV (2025)",
-          "price": 159999,
-          "currency": "EGP",
-          "url": "https://www.samsung.com/eg/tvs/oled-tv/s85f-77-inch-oled-4k-smart-tv-qa77s85faexeg/"
+          "url": "https://www.samsung.com/eg/tvs/mini-led-tv/m70h-55-inch-4k-smart-tv-ua55m70hauxeg/"
         }
       ]
     },
     "washers": {
       "heading": "غسالات سامسونج",
-      "read_at": "2027-01-01T09:58:04.921Z",
+      "read_at": "2027-01-01T10:45:58.068Z",
       "live": true,
       "source": {
         "name": "متجر سامسونج مصر",
